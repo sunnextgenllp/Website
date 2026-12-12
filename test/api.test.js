@@ -214,6 +214,8 @@ test('brand pages: About, Contact, business schema, Haryana GST split', async ()
   assert.match(a.body, /DIPP275521/);
   assert.match(a.body, /UDYAM-HR-06-0090345/);
   assert.match(a.body, /BNI.*Pragati/);
+  assert.match(a.body, /"hasMap":"https:\/\/maps\.google\.com\/\?cid=14298327436145088769"/);
+  assert.match((await call('GET', '/contact')).body, /google\.com\/maps\/embed/);
   assert.match(a.body, /linkedin\.com\/company\/sunnextgenllp/);
   assert.match(a.body, /"taxID":"06AFXFS0395C1ZN"/);
   assert.match(a.body, /GSTIN 06AFXFS0395C1ZN/);

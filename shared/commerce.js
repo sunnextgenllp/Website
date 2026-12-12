@@ -19,6 +19,9 @@
     email: 'info@sunnextgen.com',
     website: 'https://www.sunnextgen.com',
     address: { street: 'Ground Floor, Shop No. 6G, Nigam Complex, Rishi Nagar, Dhobi Ghaat Road', city: 'Hisar', state: 'Haryana', pin: '125001' },
+    // Google Business Profile (Maps listing) for the Hisar shop
+    maps: { lat: 29.2089423, lng: 75.5969869, url: 'https://maps.google.com/?cid=14298327436145088769',
+      embed: 'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3482.496662896437!2d75.59698689999999!3d29.208942299999997!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x391233231f7f2f8f%3A0xc66ddd0c21a65901!2sSunnext%20Gen%20LLP%20%7C%20Solar%20Structure%20and%20Accessories%20Manufacturer!5e0!3m2!1sen!2sin!4v1797109585779!5m2!1sen!2sin' },
     social: '@sunnextgenllp',   // same handle on Facebook, Instagram, LinkedIn and X (check each link in the footer)
     credentials: ['ISO 9001:2015 (Quality Management)', 'ISO 14001:2015 (Environmental Management)', 'MSME (Udyam) registered micro enterprise, UDYAM-HR-06-0090345', 'DPIIT-recognised startup (Startup India, DIPP275521)'],
     memberships: [{ name: 'BNI (Business Network International)', chapter: 'Pragati', region: 'Urban Haryana' }],

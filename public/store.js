@@ -168,11 +168,12 @@
     <a href="tel:+919896632882"><b>Call</b><span>${esc(K.phone)}</span><span class="small mut">Neeraj Gupta, Partner</span></a>
     <a href="https://wa.me/91${esc(K.whatsapp)}" rel="noopener"><b>WhatsApp</b><span>${esc(K.phone)}</span><span class="small mut">Photos, BOQs and quotes</span></a>
     <a href="mailto:${esc(K.email)}"><b>Email</b><span>${esc(K.email)}</span><span class="small mut">Tenders and bulk enquiries</span></a>
-    <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent('SunNext Gen LLP, Nigam Complex, Rishi Nagar, Hisar 125001')}" rel="noopener"><b>Visit</b><span>Shop 6G, Nigam Complex</span><span class="small mut">Rishi Nagar, Dhobi Ghaat Road, Hisar, Haryana ${esc(K.address.pin)}</span></a></div>
+    <a href="${esc(K.maps.url)}" rel="noopener"><b>Visit</b><span>Shop 6G, Nigam Complex</span><span class="small mut">Rishi Nagar, Dhobi Ghaat Road, Hisar, Haryana ${esc(K.address.pin)}</span></a></div>
     <p class="small mut" style="margin-top:12px">GSTIN ${esc(K.gstin)} · Udyam ${esc(K.udyam)}</p>`;
 
   V.contact = () => `<section class="band"><div class="wrap"><span class="eyebrow">Contact</span><h1>Let’s plan your next project</h1>
     <p>Tell us what you are building. We reply with stock, prices and delivery time.</p>${CONTACT()}
+    <div class="mapwrap reveal"><iframe src="${esc(K.maps.embed)}" title="SunNext Gen LLP on Google Maps, Nigam Complex, Hisar" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><a class="btn gold" href="${esc(K.maps.url)}" rel="noopener">Get directions · reviews on Google</a></div>
     <div class="split" style="margin-top:40px"><div><h2>Send an enquiry</h2><form class="form" id="contactf">
       <label>Name<input id="xn" autocomplete="name" required></label><label>Mobile number<input id="xp" inputmode="numeric" autocomplete="tel" required></label>
       <label>Email (optional)<input id="xe" type="email" autocomplete="email"></label><label>City<input id="xc" autocomplete="address-level2"></label>

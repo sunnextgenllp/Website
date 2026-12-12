@@ -17,6 +17,7 @@ const addr = () => `${K.address.street}, ${K.address.city}, ${K.address.state} $
 const ORG = base => ({ '@context': 'https://schema.org', '@type': ['Organization', 'LocalBusiness'], '@id': base + '/#org', name: K.company, slogan: K.tagline,
   url: base + '/', logo: base + '/brand/badge-512.png', image: base + '/brand/badge-512.png', telephone: K.phone.replace(/\s/g, '-'), email: K.email,
   address: { '@type': 'PostalAddress', streetAddress: K.address.street, addressLocality: K.address.city, addressRegion: K.address.state, postalCode: K.address.pin, addressCountry: 'IN' },
+  geo: { '@type': 'GeoCoordinates', latitude: K.maps.lat, longitude: K.maps.lng }, hasMap: K.maps.url,
   areaServed: 'IN', founder: { '@type': 'Person', name: 'Neeraj Gupta', jobTitle: 'Partner' },
   taxID: K.gstin, vatID: K.gstin,
   memberOf: K.memberships.map(m => ({ '@type': 'Organization', name: `${m.name}, ${m.chapter} chapter, ${m.region}` })),
@@ -101,7 +102,8 @@ function contactPage(base) {
     body: `<h1>Contact SunNext Gen LLP</h1><p class="lede">Tell us what you are building. We reply with stock, prices and delivery time.</p>
 <dl class="specs"><dt>Phone and WhatsApp</dt><dd><a href="tel:${esc(K.phone.replace(/\s/g, ''))}">${esc(K.phone)}</a></dd><dt>Email</dt><dd><a href="mailto:${esc(K.email)}">${esc(K.email)}</a></dd>
 <dt>Address</dt><dd>${esc(addr())}</dd><dt>GSTIN</dt><dd>${esc(K.gstin)}</dd><dt>Udyam (MSME)</dt><dd>${esc(K.udyam)}</dd><dt>Social</dt><dd>${esc(K.social)} on ${ORG(base).sameAs.map(u => `<a href="${esc(u)}" rel="noopener">${esc(u.replace(/^https:\/\/(www\.)?/, '').split('.')[0].replace(/^./, c => c.toUpperCase()).replace('Linkedin', 'LinkedIn').replace('X', 'X'))}</a>`).join(', ')}</dd></dl>
-<p><a class="btn pri" href="/#contact">Send an enquiry</a></p>` });
+<h2>Find us on Google Maps</h2><iframe class="map" src="${esc(K.maps.embed)}" title="SunNext Gen LLP on Google Maps, Nigam Complex, Hisar" width="600" height="450" style="border:0;width:100%;max-width:100%;border-radius:16px" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<p><a class="btn" href="${esc(K.maps.url)}" rel="noopener">Open in Google Maps and get directions</a> <a class="btn pri" href="/#contact">Send an enquiry</a></p>` });
 }
 
 function sitemap(products, base) {

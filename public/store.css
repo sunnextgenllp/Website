@@ -246,3 +246,8 @@ input[type=range].sunrange::-moz-range-thumb{width:30px;height:30px;border-radiu
 .skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:8px;z-index:99;background:var(--bg);color:var(--ink);padding:10px 14px;border-radius:8px}
 .adm aside button{color:#d8eadf}.adm aside button[aria-current=page]{background:#ffffff1f;color:#fff;box-shadow:inset 3px 0 0 var(--gold)}
 @media(max-width:480px){.hero .stats{gap:6px}.hero .stats div{padding:8px}.hero .stats span{font-size:12px}}
+
+/* Google Maps (Business Profile) on Contact */
+.mapwrap{position:relative;background:#e7efe4;margin-top:32px;border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:0 10px 30px rgba(2,61,31,.12)}
+.mapwrap iframe{display:block;width:100%;height:clamp(280px,45vw,440px);border:0}
+.mapwrap .btn{position:absolute;left:16px;bottom:16px}
