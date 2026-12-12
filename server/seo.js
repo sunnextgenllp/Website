@@ -18,7 +18,8 @@ const ORG = base => ({ '@context': 'https://schema.org', '@type': ['Organization
   url: base + '/', logo: base + '/brand/badge-512.png', image: base + '/brand/badge-512.png', telephone: K.phone.replace(/\s/g, '-'), email: K.email,
   address: { '@type': 'PostalAddress', streetAddress: K.address.street, addressLocality: K.address.city, addressRegion: K.address.state, postalCode: K.address.pin, addressCountry: 'IN' },
   areaServed: 'IN', founder: { '@type': 'Person', name: 'Neeraj Gupta', jobTitle: 'Partner' },
-  hasCredential: K.credentials.filter(n => !/MSME/.test(n)).map(n => ({ '@type': 'EducationalOccupationalCredential', name: n })),
+  taxID: K.gstin, vatID: K.gstin,
+  hasCredential: K.credentials.map(n => ({ '@type': 'EducationalOccupationalCredential', name: n })),
   sameAs: ['https://www.facebook.com/sunnextgenllp', 'https://www.instagram.com/sunnextgenllp', 'https://x.com/sunnextgenllp'] });
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
@@ -35,7 +36,7 @@ ${image ? `<meta property="og:image" content="${esc(image)}"><meta name="twitter
 ${[ORG(base), ...(jsonld || [])].map(j => `<script type="application/ld+json">${JSON.stringify(j).replace(/</g, '\\u003c')}</script>`).join('')}
 </head><body><header class="top band"><a class="logo" href="/"><img src="/brand/badge-128.webp" alt="" width="48" height="48"><span class="wm"><b>Sun<span>Next</span> Gen</b><small>Solar structures &amp; BOS</small></span></a><nav class="nav"><a href="/#shop">Shop</a><a href="/#kit">Kit builder</a><a href="/#partner">Partners</a><a href="/about">About</a><a href="/contact">Contact</a></nav></header>
 <main class="band seo">${body}</main>
-<footer class="foot band"><p><b>${esc(K.company)}</b> · ${esc(K.tagline)}<br>${esc(addr())} · <a href="tel:${esc(K.phone.replace(/\s/g, ''))}">${esc(K.phone)}</a> · <a href="mailto:${esc(K.email)}">${esc(K.email)}</a></p></footer></body></html>`;
+<footer class="foot band"><p><b>${esc(K.company)}</b> · ${esc(K.tagline)}<br>${esc(addr())} · GSTIN ${esc(K.gstin)} · <a href="tel:${esc(K.phone.replace(/\s/g, ''))}">${esc(K.phone)}</a> · <a href="mailto:${esc(K.email)}">${esc(K.email)}</a></p></footer></body></html>`;
 }
 
 function productPage(p, base) {
@@ -88,7 +89,7 @@ function aboutPage(base) {
 <h2>Our story</h2><p>The idea took shape when Neeraj Gupta returned to his hometown, Hisar, and saw installers, dealers and EPC companies calling several suppliers for the materials of one project. Inspired by stores that keep many brands under one roof, and with guidance from Pankaj Ji, in the inverter and battery trade since 2013, he started SunNext Gen LLP to do the same for solar procurement.</p>
 <h2>What we supply</h2><p>GI C and U channels, solar mounting structures, MC4 connectors, ACDB and DCDB boxes, earthing products, cable trays, clamps, fasteners and other solar accessories.</p>
 <h2>Partner’s message</h2><blockquote class="quote">You don’t need to know everything before starting a business. You need the willingness to learn, the courage to take responsibility and the patience to build the right systems. Give value first. Build trust. Grow together.</blockquote><p>Neeraj Gupta, Partner</p>
-<h2>Certifications</h2><ul><li>ISO 9001:2015 Quality Management System, certificate 305026070620Q</li><li>ISO 14001:2015 Environmental Management System, certificate 305026070621E</li><li>MSME registered</li><li>Startup India: recognised by DPIIT, Government of India, Renewable Energy industry, certificate DIPP275521, valid to 17 March 2036</li></ul>
+<h2>Certifications</h2><ul><li>ISO 9001:2015 Quality Management System, certificate 305026070620Q</li><li>ISO 14001:2015 Environmental Management System, certificate 305026070621E</li><li>MSME: Udyam registered micro enterprise (manufacturing), Ministry of MSME, registration UDYAM-HR-06-0090345</li><li>Startup India: recognised by DPIIT, Government of India, Renewable Energy industry, certificate DIPP275521, valid to 17 March 2036</li></ul>
 <p><a class="btn pri" href="/#about">See the full story</a> <a class="btn" href="/contact">Contact us</a></p>` });
 }
 
@@ -98,7 +99,7 @@ function contactPage(base) {
     jsonld: [{ '@context': 'https://schema.org', '@type': 'ContactPage', name: 'Contact SunNext Gen LLP', url: base + '/contact', mainEntity: { '@id': base + '/#org' } }],
     body: `<h1>Contact SunNext Gen LLP</h1><p class="lede">Tell us what you are building. We reply with stock, prices and delivery time.</p>
 <dl class="specs"><dt>Phone and WhatsApp</dt><dd><a href="tel:${esc(K.phone.replace(/\s/g, ''))}">${esc(K.phone)}</a></dd><dt>Email</dt><dd><a href="mailto:${esc(K.email)}">${esc(K.email)}</a></dd>
-<dt>Address</dt><dd>${esc(addr())}</dd><dt>Social</dt><dd>${esc(K.social)}</dd></dl>
+<dt>Address</dt><dd>${esc(addr())}</dd><dt>GSTIN</dt><dd>${esc(K.gstin)}</dd><dt>Udyam (MSME)</dt><dd>${esc(K.udyam)}</dd><dt>Social</dt><dd>${esc(K.social)}</dd></dl>
 <p><a class="btn pri" href="/#contact">Send an enquiry</a></p>` });
 }
 

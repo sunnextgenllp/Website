@@ -139,7 +139,7 @@
     ['How do trade prices work?', 'Apply on the Partners page. Once approved you get an access code, and every price on the site switches to your dealer or distributor price.'],
     ['Can I pay cash on delivery?', `For part orders up to ${inr(K.codMaxOrder)} you can pay ${K.codAdvancePct}% (at least ₹${K.codAdvanceMin}) now and the rest on delivery. Structure kits are prepaid.`],
     ['Where are you based, and do you deliver?', 'We are in Rishi Nagar, Hisar, Haryana and ship across India. Freight is confirmed by PIN code before dispatch.'],
-    ['Is the company certified?', 'SunNext Gen LLP is ISO 9001:2015 and ISO 14001:2015 certified, MSME registered, and a DPIIT-recognised startup under Startup India (certificate DIPP275521).']
+    ['Is the company certified?', 'SunNext Gen LLP is ISO 9001:2015 and ISO 14001:2015 certified, an MSME (Udyam) registered micro enterprise (UDYAM-HR-06-0090345), and a DPIIT-recognised startup under Startup India (certificate DIPP275521).']
   ];
 
   V.about = () => `<section class="band hero" style="grid-template-columns:1fr"><div class="wrap"><span class="eyebrow">About SunNext Gen LLP</span><h1>One Roof. Multiple Solutions. <em>One Reliable Partner.</em></h1>
@@ -160,14 +160,15 @@
       <a class="cert" href="img/iso-9001-800.webp" target="_blank" rel="noopener"><img src="img/iso-9001-400.webp" width="400" height="565" alt="ISO 9001:2015 certificate of registration for SunNext Gen LLP, certificate number 305026070620Q" loading="lazy"><b>ISO 9001:2015</b><span class="small mut">Quality Management System · No. 305026070620Q</span></a>
       <a class="cert" href="img/iso-14001-800.webp" target="_blank" rel="noopener"><img src="img/iso-14001-400.webp" width="400" height="565" alt="ISO 14001:2015 certificate of registration for SunNext Gen LLP, certificate number 305026070621E" loading="lazy"><b>ISO 14001:2015</b><span class="small mut">Environmental Management System · No. 305026070621E</span></a>
       <a class="cert" href="img/startup-india-1600.webp" target="_blank" rel="noopener"><img src="img/startup-india-800.webp" width="800" height="565" alt="Startup India certificate of recognition from DPIIT, Government of India, for SunNext Gen LLP, certificate number DIPP275521" loading="lazy"><b>Startup India (DPIIT)</b><span class="small mut">Recognised startup, Renewable Energy · No. DIPP275521 · valid to 17 March 2036</span></a>
-      <div class="cert" style="align-content:center"><b>MSME registered</b><span class="small mut">Micro, Small and Medium Enterprise</span></div>
+      <a class="cert" href="img/msme-udyam-1600.webp" target="_blank" rel="noopener"><img src="img/msme-udyam-800.webp" width="800" height="382" alt="Udyam registration certificate from the Ministry of MSME, Government of India, for SunNext Gen LLP, micro enterprise, manufacturing, number UDYAM-HR-06-0090345" loading="lazy"><b>MSME (Udyam)</b><span class="small mut">Micro enterprise, Manufacturing · No. UDYAM-HR-06-0090345</span></a>
     </div></div></section>`;
 
   const CONTACT = () => `<div class="contact">
     <a href="tel:+919896632882"><b>Call</b><span>${esc(K.phone)}</span><span class="small mut">Neeraj Gupta, Partner</span></a>
     <a href="https://wa.me/91${esc(K.whatsapp)}" rel="noopener"><b>WhatsApp</b><span>${esc(K.phone)}</span><span class="small mut">Photos, BOQs and quotes</span></a>
     <a href="mailto:${esc(K.email)}"><b>Email</b><span>${esc(K.email)}</span><span class="small mut">Tenders and bulk enquiries</span></a>
-    <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent('SunNext Gen LLP, Nigam Complex, Rishi Nagar, Hisar 125001')}" rel="noopener"><b>Visit</b><span>Shop 6G, Nigam Complex</span><span class="small mut">Rishi Nagar, Dhobi Ghaat Road, Hisar, Haryana ${esc(K.address.pin)}</span></a></div>`;
+    <a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent('SunNext Gen LLP, Nigam Complex, Rishi Nagar, Hisar 125001')}" rel="noopener"><b>Visit</b><span>Shop 6G, Nigam Complex</span><span class="small mut">Rishi Nagar, Dhobi Ghaat Road, Hisar, Haryana ${esc(K.address.pin)}</span></a></div>
+    <p class="small mut" style="margin-top:12px">GSTIN ${esc(K.gstin)} · Udyam ${esc(K.udyam)}</p>`;
 
   V.contact = () => `<section class="band"><div class="wrap"><span class="eyebrow">Contact</span><h1>Let’s plan your next project</h1>
     <p>Tell us what you are building. We reply with stock, prices and delivery time.</p>${CONTACT()}
@@ -316,7 +317,8 @@
     return `<section class="band"><div class="wrap split"><div><p class="okm">Order placed</p><h1>${esc(o.no)}</h1>
       <p>Keep this number. With your phone number it opens the order on the <a href="#track">tracking page</a>.</p>
       <div class="facts"><div><span class="small mut">Total</span><div class="big">${inr(o.total)}</div></div><div><span class="small mut">To pay now</span><div class="big">${inr(o.payNow)}</div></div></div>
-      <p class="notice">Next: we confirm freight for PIN ${esc(o.customer.pin)} and send payment details. The order shows "Awaiting payment" until the payment is matched, then "Confirmed".</p></div>
+      <p class="notice">Next: we confirm freight for PIN ${esc(o.customer.pin)} and send payment details. The order shows "Awaiting payment" until the payment is matched, then "Confirmed".</p>
+      <p class="small mut">GST invoice from ${esc(K.company)}, GSTIN ${esc(K.gstin)}.</p></div>
       <div><h2>What you ordered</h2><table class="stack"><thead><tr><th>Item</th><th class="n">Qty</th><th class="n">Amount</th></tr></thead><tbody>${o.items.map(i => `<tr><td>${esc(i.name)}</td><td class="n">${esc(i.qty)}</td><td class="n">${inr(i.amount)}</td></tr>`).join('')}</tbody></table></div></div></section>`;
   };
 

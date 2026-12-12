@@ -197,7 +197,7 @@ The column names match what the importer recognises, and the CRM matches custome
 
 ## Before going live
 
-1. In `shared/commerce.js` → `CONFIG`, add the `gstin`. Company state (Haryana), phone, WhatsApp, email and address are filled in.
+1. Company details in `shared/commerce.js` → `CONFIG` are filled in: GSTIN 06AFXFS0395C1ZN, Udyam UDYAM-HR-06-0090345, state Haryana, phone, WhatsApp, email and address. Check them once more before launch.
 2. Price the 6 products still "on request": both earthing kits, the ESE arrester, the pipe-in-pipe rod, the ACDB with NVR, and the rooftop BOS kit. The kit builder includes earthing kits and the arrester, so until they have prices every kit sends part of its list to a quote.
 3. Connect a payment gateway such as Razorpay or Cashfree. Today an order is saved as "Awaiting payment" and the owner marks it Paid.
 4. Run behind HTTPS with `SECRET`, `BASE_URL` and `DB_FILE` set, plus the email variables. Create the login with `npm run set-admin -- <email>` on the server. Back up the SQLite file and `public/media/` daily.
