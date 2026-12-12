@@ -88,7 +88,7 @@ function aboutPage(base) {
 <h2>Our story</h2><p>The idea took shape when Neeraj Gupta returned to his hometown, Hisar, and saw installers, dealers and EPC companies calling several suppliers for the materials of one project. Inspired by stores that keep many brands under one roof, and with guidance from Pankaj Ji, in the inverter and battery trade since 2013, he started SunNext Gen LLP to do the same for solar procurement.</p>
 <h2>What we supply</h2><p>GI C and U channels, solar mounting structures, MC4 connectors, ACDB and DCDB boxes, earthing products, cable trays, clamps, fasteners and other solar accessories.</p>
 <h2>Partner’s message</h2><blockquote class="quote">You don’t need to know everything before starting a business. You need the willingness to learn, the courage to take responsibility and the patience to build the right systems. Give value first. Build trust. Grow together.</blockquote><p>Neeraj Gupta, Partner</p>
-<h2>Certifications</h2><ul><li>ISO 9001:2015 Quality Management System, certificate 305026070620Q</li><li>ISO 14001:2015 Environmental Management System, certificate 305026070621E</li><li>MSME registered</li><li>Startup India: recognised by DPIIT, Government of India, Renewable Energy industry, certificate DIPP275321, valid to 17 March 2036</li></ul>
+<h2>Certifications</h2><ul><li>ISO 9001:2015 Quality Management System, certificate 305026070620Q</li><li>ISO 14001:2015 Environmental Management System, certificate 305026070621E</li><li>MSME registered</li><li>Startup India: recognised by DPIIT, Government of India, Renewable Energy industry, certificate DIPP275521, valid to 17 March 2036</li></ul>
 <p><a class="btn pri" href="/#about">See the full story</a> <a class="btn" href="/contact">Contact us</a></p>` });
 }
 

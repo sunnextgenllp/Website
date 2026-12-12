@@ -139,7 +139,7 @@
     ['How do trade prices work?', 'Apply on the Partners page. Once approved you get an access code, and every price on the site switches to your dealer or distributor price.'],
     ['Can I pay cash on delivery?', `For part orders up to ${inr(K.codMaxOrder)} you can pay ${K.codAdvancePct}% (at least ₹${K.codAdvanceMin}) now and the rest on delivery. Structure kits are prepaid.`],
     ['Where are you based, and do you deliver?', 'We are in Rishi Nagar, Hisar, Haryana and ship across India. Freight is confirmed by PIN code before dispatch.'],
-    ['Is the company certified?', 'SunNext Gen LLP is ISO 9001:2015 and ISO 14001:2015 certified, MSME registered, and a DPIIT-recognised startup under Startup India (certificate DIPP275321).']
+    ['Is the company certified?', 'SunNext Gen LLP is ISO 9001:2015 and ISO 14001:2015 certified, MSME registered, and a DPIIT-recognised startup under Startup India (certificate DIPP275521).']
   ];
 
   V.about = () => `<section class="band hero" style="grid-template-columns:1fr"><div class="wrap"><span class="eyebrow">About SunNext Gen LLP</span><h1>One Roof. Multiple Solutions. <em>One Reliable Partner.</em></h1>
@@ -159,7 +159,7 @@
     <div class="certs">
       <a class="cert" href="img/iso-9001-800.webp" target="_blank" rel="noopener"><img src="img/iso-9001-400.webp" width="400" height="565" alt="ISO 9001:2015 certificate of registration for SunNext Gen LLP, certificate number 305026070620Q" loading="lazy"><b>ISO 9001:2015</b><span class="small mut">Quality Management System · No. 305026070620Q</span></a>
       <a class="cert" href="img/iso-14001-800.webp" target="_blank" rel="noopener"><img src="img/iso-14001-400.webp" width="400" height="565" alt="ISO 14001:2015 certificate of registration for SunNext Gen LLP, certificate number 305026070621E" loading="lazy"><b>ISO 14001:2015</b><span class="small mut">Environmental Management System · No. 305026070621E</span></a>
-      <a class="cert" href="img/startup-india-524.webp" target="_blank" rel="noopener"><img src="img/startup-india-524.webp" width="524" height="378" alt="Startup India certificate of recognition from DPIIT, Government of India, for SunNext Gen LLP, certificate number DIPP275321" loading="lazy"><b>Startup India (DPIIT)</b><span class="small mut">Recognised startup, Renewable Energy · No. DIPP275321 · valid to 17 March 2036</span></a>
+      <a class="cert" href="img/startup-india-1600.webp" target="_blank" rel="noopener"><img src="img/startup-india-800.webp" width="800" height="565" alt="Startup India certificate of recognition from DPIIT, Government of India, for SunNext Gen LLP, certificate number DIPP275521" loading="lazy"><b>Startup India (DPIIT)</b><span class="small mut">Recognised startup, Renewable Energy · No. DIPP275521 · valid to 17 March 2036</span></a>
       <div class="cert" style="align-content:center"><b>MSME registered</b><span class="small mut">Micro, Small and Medium Enterprise</span></div>
     </div></div></section>`;
 
