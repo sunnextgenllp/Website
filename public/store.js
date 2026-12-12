@@ -164,6 +164,19 @@
       <div class="cert" style="align-content:center"><b>BNI member</b><span class="small mut">Pragati chapter, Urban Haryana region · Business Network International, the referral network for business owners</span></div>
     </div></div></section>`;
 
+  // Drawn map card first; the live Google map loads only when asked (faster page, works where embeds are blocked).
+  const MAPCARD = () => `<button class="mapcard" data-map aria-label="Show SunNext Gen LLP on the live Google map">
+    <svg viewBox="0 0 800 380" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="800" height="380" fill="#e7efe4"/>
+      <path d="M0 300 C200 280 330 340 520 300 S760 250 800 265 V380 H0Z" fill="#d4e6cf"/>
+      <g stroke="#fff" stroke-width="8" fill="none"><path d="M180 -20 V400"/><path d="M620 -20 V400"/><path d="M-20 130 H820"/><path d="M-20 340 H820"/><path d="M700 -20 L780 400"/></g>
+      <g stroke="#fff" stroke-width="18" fill="none" stroke-linecap="round"><path d="M-20 270 H820"/><path d="M400 -20 V400"/></g>
+      <g fill="#c9dcc4"><rect x="200" y="150" width="180" height="100" rx="8"/><rect x="420" y="150" width="180" height="100" rx="8"/><rect x="200" y="20" width="180" height="90" rx="8"/><rect x="420" y="290" width="180" height="40" rx="8"/></g>
+      <text x="430" y="262" font-size="15" fill="#5b6b60" font-family="Archivo,sans-serif">Dhobi Ghaat Road</text>
+      <text x="430" y="122" font-size="15" fill="#5b6b60" font-family="Archivo,sans-serif">Rishi Nagar</text>
+      <g transform="translate(400 270)"><circle r="40" fill="#f2c230" opacity=".25"><animate attributeName="r" values="26;50;26" dur="2.4s" repeatCount="indefinite"/></circle>
+        <path d="M0 0 C-22 -30 -26 -40 -26 -52 A26 26 0 1 1 26 -52 C26 -40 22 -30 0 0Z" fill="#023d1f"/><circle cy="-52" r="10" fill="#f2c230"/></g></svg>
+    <span class="maplabel"><b>SunNext Gen LLP</b><span>Shop 6G, Nigam Complex, Rishi Nagar, Hisar 125001</span><em>Tap to open the live Google map</em></span></button>
+    <a class="btn gold" href="${esc(K.maps.url)}" target="_blank" rel="noopener">Get directions · reviews on Google</a>`;
   const CONTACT = () => `<div class="contact">
     <a href="tel:+919896632882"><b>Call</b><span>${esc(K.phone)}</span><span class="small mut">Neeraj Gupta, Partner</span></a>
     <a href="https://wa.me/91${esc(K.whatsapp)}" rel="noopener"><b>WhatsApp</b><span>${esc(K.phone)}</span><span class="small mut">Photos, BOQs and quotes</span></a>
@@ -173,7 +186,7 @@
 
   V.contact = () => `<section class="band"><div class="wrap"><span class="eyebrow">Contact</span><h1>Let’s plan your next project</h1>
     <p>Tell us what you are building. We reply with stock, prices and delivery time.</p>${CONTACT()}
-    <div class="mapwrap reveal"><iframe src="${esc(K.maps.embed)}" title="SunNext Gen LLP on Google Maps, Nigam Complex, Hisar" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe><a class="btn gold" href="${esc(K.maps.url)}" rel="noopener">Get directions · reviews on Google</a></div>
+    <div class="mapwrap reveal" id="mapbox">${MAPCARD()}</div>
     <div class="split" style="margin-top:40px"><div><h2>Send an enquiry</h2><form class="form" id="contactf">
       <label>Name<input id="xn" autocomplete="name" required></label><label>Mobile number<input id="xp" inputmode="numeric" autocomplete="tel" required></label>
       <label>Email (optional)<input id="xe" type="email" autocomplete="email"></label><label>City<input id="xc" autocomplete="address-level2"></label>
@@ -366,6 +379,13 @@
   const busy = async (btn, fn) => { btn && (btn.disabled = true); try { await fn(); } finally { btn && (btn.disabled = false); } };
 
   document.addEventListener('click', e => {
+    const mb = e.target.closest('[data-map]');
+    if (mb) {
+      e.preventDefault();
+      if (API.mode() === 'server') mb.outerHTML = `<iframe src="${esc(K.maps.embed)}" title="SunNext Gen LLP on Google Maps, Nigam Complex, Hisar" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>`;
+      else window.open(K.maps.url, '_blank', 'noopener');   // preview pages block embedded maps
+      return;
+    }
     const t = e.target.closest('button,a'); if (!t) return;
     const d = t.dataset;
     if (d.add) add(d.add);
