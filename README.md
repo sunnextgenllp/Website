@@ -158,7 +158,7 @@ The brand comes from the SunNext Gen LLP logo and visiting card: forest green `#
 
 - `badge-128/256/512.webp` and `badge-512.png` are the round logo, cut from the card artwork. Replace them with the original vector logo file when you have it.
 - `favicon-48.png` and `apple-touch-icon.png` are the browser and phone icons.
-- `public/img/` holds the partner's portrait and the ISO 9001 and ISO 14001 certificates, used on the About page.
+- `public/img/` holds the partner's portrait, the ISO 9001 and ISO 14001 certificates and the Startup India (DPIIT) certificate, used on the About page.
 
 Company details (phone, email, address, GST state, social handle, credentials) are in `CONFIG` in `shared/commerce.js`.
 

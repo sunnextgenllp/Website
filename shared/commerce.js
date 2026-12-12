@@ -19,7 +19,7 @@
     website: 'https://www.sunnextgen.com',
     address: { street: 'Ground Floor, Shop No. 6G, Nigam Complex, Rishi Nagar, Dhobi Ghaat Road', city: 'Hisar', state: 'Haryana', pin: '125001' },
     social: '@sunnextgenllp',   // same handle on Facebook, Instagram, LinkedIn and X (check each link in the footer)
-    credentials: ['ISO 9001:2015 (Quality Management)', 'ISO 14001:2015 (Environmental Management)', 'MSME registered', 'Startup India recognised'],
+    credentials: ['ISO 9001:2015 (Quality Management)', 'ISO 14001:2015 (Environmental Management)', 'MSME registered', 'DPIIT-recognised startup (Startup India, DIPP275321)'],
     codAdvancePct: 5,           // partial COD: pay this % now ...
     codAdvanceMin: 45,          // ... or at least this many rupees
     codMaxOrder: 25000,         // partial COD only up to this order total

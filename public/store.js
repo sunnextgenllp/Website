@@ -139,7 +139,7 @@
     ['How do trade prices work?', 'Apply on the Partners page. Once approved you get an access code, and every price on the site switches to your dealer or distributor price.'],
     ['Can I pay cash on delivery?', `For part orders up to ${inr(K.codMaxOrder)} you can pay ${K.codAdvancePct}% (at least ₹${K.codAdvanceMin}) now and the rest on delivery. Structure kits are prepaid.`],
     ['Where are you based, and do you deliver?', 'We are in Rishi Nagar, Hisar, Haryana and ship across India. Freight is confirmed by PIN code before dispatch.'],
-    ['Is the company certified?', 'SunNext Gen LLP is ISO 9001:2015 and ISO 14001:2015 certified, MSME registered and recognised under Startup India.']
+    ['Is the company certified?', 'SunNext Gen LLP is ISO 9001:2015 and ISO 14001:2015 certified, MSME registered, and a DPIIT-recognised startup under Startup India (certificate DIPP275321).']
   ];
 
   V.about = () => `<section class="band hero" style="grid-template-columns:1fr"><div class="wrap"><span class="eyebrow">About SunNext Gen LLP</span><h1>One Roof. Multiple Solutions. <em>One Reliable Partner.</em></h1>
@@ -154,12 +154,13 @@
     <p class="quote">You don’t need to know everything before starting a business. You need the willingness to learn, the courage to take responsibility and the patience to build the right systems.</p><p><b>Neeraj Gupta</b>, Partner</p></div>
     <div><span class="eyebrow">Where we are going</span><h2>Next on the journey</h2><ul class="plist"><li>Stronger manufacturing and a wider product range</li><li>A dealer and distributor network across India</li><li>Export to international markets, starting with Africa</li><li>A trusted name in solar supply that helps India’s renewable energy grow</li></ul>
     <a class="btn gold" href="#partner">Become a partner</a></div></div></section>
-  <section class="band"><div class="wrap"><span class="eyebrow">Certified</span><h2>Quality and environment, independently assessed</h2>
-    <p>Certified by QRO Certification LLP for manufacturing, assembly, trading, supply, installation and maintenance of solar structures, solar accessories, electrical assemblies and renewable energy products. Valid to 5 July 2029, with yearly audits.</p>
+  <section class="band"><div class="wrap"><span class="eyebrow">Certified</span><h2>Certified and government-recognised</h2>
+    <p>ISO certified by QRO Certification LLP for manufacturing, assembly, trading, supply, installation and maintenance of solar structures, solar accessories, electrical assemblies and renewable energy products (valid to 5 July 2029, with yearly audits). Recognised as a startup by DPIIT, Ministry of Commerce and Industry, Government of India, in the Renewable Energy industry.</p>
     <div class="certs">
       <a class="cert" href="img/iso-9001-800.webp" target="_blank" rel="noopener"><img src="img/iso-9001-400.webp" width="400" height="565" alt="ISO 9001:2015 certificate of registration for SunNext Gen LLP, certificate number 305026070620Q" loading="lazy"><b>ISO 9001:2015</b><span class="small mut">Quality Management System · No. 305026070620Q</span></a>
       <a class="cert" href="img/iso-14001-800.webp" target="_blank" rel="noopener"><img src="img/iso-14001-400.webp" width="400" height="565" alt="ISO 14001:2015 certificate of registration for SunNext Gen LLP, certificate number 305026070621E" loading="lazy"><b>ISO 14001:2015</b><span class="small mut">Environmental Management System · No. 305026070621E</span></a>
-      <div class="cert" style="align-content:center"><b>MSME registered</b><span class="small mut">Micro, Small and Medium Enterprise</span><b style="margin-top:12px">Startup India</b><span class="small mut">Recognised startup</span></div>
+      <a class="cert" href="img/startup-india-524.webp" target="_blank" rel="noopener"><img src="img/startup-india-524.webp" width="524" height="378" alt="Startup India certificate of recognition from DPIIT, Government of India, for SunNext Gen LLP, certificate number DIPP275321" loading="lazy"><b>Startup India (DPIIT)</b><span class="small mut">Recognised startup, Renewable Energy · No. DIPP275321 · valid to 17 March 2036</span></a>
+      <div class="cert" style="align-content:center"><b>MSME registered</b><span class="small mut">Micro, Small and Medium Enterprise</span></div>
     </div></div></section>`;
 
   const CONTACT = () => `<div class="contact">

@@ -211,6 +211,7 @@ test('brand pages: About, Contact, business schema, Haryana GST split', async ()
   assert.match(a.body, /"@type":\["Organization","LocalBusiness"\]/);
   assert.match(a.body, /"postalCode":"125001"/);
   assert.match(a.body, /ISO 9001:2015/);
+  assert.match(a.body, /DIPP275321/);
   assert.match((await call('GET', '/contact')).body, /info@sunnextgen\.com/);
   assert.equal((await call('GET', '/solar-structure-manufacturer-in-hisar')).status, 200);
   const sm = (await call('GET', '/sitemap.xml')).body;

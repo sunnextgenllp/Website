@@ -227,7 +227,7 @@ input[type=range].sunrange::-moz-range-thumb{width:30px;height:30px;border-radiu
 .dark .quote{color:#fff}
 @media(max-width:760px){.founder{grid-template-columns:1fr}.founder img{max-width:280px}}
 .certs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:18px}
-.cert{display:grid;gap:8px;text-decoration:none;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:12px}
+.cert{display:grid;gap:8px;align-content:start;text-decoration:none;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:12px}
 .cert img{width:100%;height:auto;border-radius:8px;transition:transform .3s}
 @media(hover:hover) and (prefers-reduced-motion:no-preference){.cert:hover img{transform:scale(1.03)}}
 .faq details{border:1px solid var(--line);border-radius:14px;padding:4px 18px;margin-bottom:10px;background:var(--bg)}
