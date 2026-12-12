@@ -213,6 +213,7 @@ test('brand pages: About, Contact, business schema, Haryana GST split', async ()
   assert.match(a.body, /ISO 9001:2015/);
   assert.match(a.body, /DIPP275521/);
   assert.match(a.body, /UDYAM-HR-06-0090345/);
+  assert.match(a.body, /BNI.*Pragati/);
   assert.match(a.body, /"taxID":"06AFXFS0395C1ZN"/);
   assert.match(a.body, /GSTIN 06AFXFS0395C1ZN/);
   assert.match((await call('GET', '/contact')).body, /info@sunnextgen\.com/);
