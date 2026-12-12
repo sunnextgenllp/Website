@@ -1,0 +1,19 @@
+{
+  "name": "sunnext-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SunNext Gen online store: storefront, back office and API. Needs Node 22.5+; sharp (photos) and nodemailer (email) are optional.",
+  "main": "server/server.js",
+  "engines": {
+    "node": ">=22.5"
+  },
+  "scripts": {
+    "start": "node --no-warnings server/server.js",
+    "test": "node --no-warnings --test test/*.test.js",
+    "set-admin": "node --no-warnings server/set-admin.js"
+  },
+  "optionalDependencies": {
+    "nodemailer": "^6.9.16",
+    "sharp": "^0.33.5"
+  }
+}

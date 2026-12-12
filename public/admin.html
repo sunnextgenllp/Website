@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Store back office</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;600;700;800&family=Poppins:wght@600;700;800&display=swap">
+<link rel="stylesheet" href="store.css">
+<link rel="stylesheet" href="brand/theme.css">
+<link rel="icon" href="brand/favicon-48.png" type="image/png">
+</head>
+<body>
+<div class="adm">
+  <aside id="side">
+    <a class="logo" href="index.html"><img src="brand/badge-128.webp" alt="" width="48" height="48" style="background:#fff"><span class="wm"><b style="color:#fff">Sun<span>Next</span> Gen</b><small style="color:var(--gold)">Back office</small></span></a>
+    <button data-tab="overview">Overview</button><button data-tab="orders">Orders</button><button data-tab="leads">Leads and quotes</button>
+    <button data-tab="partners">Partners</button><button data-tab="products">Products and prices</button><button data-tab="photos">Product photos</button>
+    <button data-tab="account">Account</button><span class="small mut" id="who"></span>
+  </aside>
+  <main id="main"><p>Loading…</p></main>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="shared/commerce.js"></script>
+<script src="shared/core.js"></script>
+<script src="api.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+/* SunNext Gen brand theme - the ONE place for the company colours and fonts.
+   Taken from the SunNext Gen LLP logo and visiting card: forest green, gold, sun orange, navy.
+   Every page (shop, back office, SEO pages) loads this after store.css.
+   First value = light mode, second = dark mode. */
+:root{
+  --co:light-dark(#0b6b3a,#4cc27e);        /* brand green: buttons, links, accents */
+  --co-deep:light-dark(#023d1f,#04190d);   /* forest green bands: hero, footer, back-office sidebar */
+  --co-ink:light-dark(#ffffff,#04190d);    /* text on brand green */
+  --gold:light-dark(#f2c230,#f5cf55);      /* gold: highlights on green, badges, rules */
+  --gold-ink:light-dark(#8a6212,#f5cf55);  /* gold dark enough for text on white */
+  --sun:light-dark(#f27a12,#ff9a40);       /* sun orange from the logo: "NEXT", the bolt, call-outs */
+  --navy:light-dark(#1e3550,#9fb6d6);      /* logo ring navy: secondary headings */
+  --bg:light-dark(#fffdf7,#08130d);        /* warm white page */
+  --panel:light-dark(#f3f0e4,#0f2217);
+  --line:light-dark(#e2dccb,#1f3a2a);
+  --ink:light-dark(#10241a,#eef5ef);
+  --mut:light-dark(#566457,#a9bcae);
+  --brand-font:'Archivo';                  /* body text */
+  --head-font:'Poppins';                   /* headings: rounded, friendly, like the card */
+}
