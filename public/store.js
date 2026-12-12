@@ -179,7 +179,7 @@
       <label>I am a<select id="xk"><option value="business">Business or EPC</option><option value="installer">Installer</option><option value="home">Homeowner</option><option value="quote">Dealer, bulk buyer</option></select></label>
       <label class="full">What do you need?<textarea id="xm" rows="4" placeholder="e.g. 50 kW structure, 10 DCDB, 500 m DC cable, delivery to Jaipur"></textarea></label>
       <div class="full"><button class="pri">Send enquiry</button> <span id="contactmsg"></span></div></form></div>
-      <div><h2>Follow us</h2><p>${esc(K.social)} on Facebook, Instagram, LinkedIn and X.</p><div class="social" style="--c:var(--ink)">${[['Facebook', 'https://www.facebook.com/sunnextgenllp'], ['Instagram', 'https://www.instagram.com/sunnextgenllp'], ['X', 'https://x.com/sunnextgenllp']].map(([n, u]) => `<a href="${u}" rel="noopener" style="color:var(--ink);border-color:var(--line)">${n}</a>`).join('')}</div>
+      <div><h2>Follow us</h2><p>${esc(K.social)} on Facebook, Instagram, LinkedIn and X: the same name everywhere.</p><div class="social" style="--c:var(--ink)">${[['Facebook', 'https://www.facebook.com/sunnextgenllp'], ['Instagram', 'https://www.instagram.com/sunnextgenllp'], ['LinkedIn', 'https://www.linkedin.com/company/sunnextgenllp'], ['X', 'https://x.com/sunnextgenllp']].map(([n, u]) => `<a href="${u}" rel="noopener" style="color:var(--ink);border-color:var(--line)">${n}</a>`).join('')}</div>
       <h2 style="margin-top:28px">Visit us</h2><p>Ground Floor, Shop No. 6G, Nigam Complex, Rishi Nagar, Dhobi Ghaat Road, Hisar, Haryana 125001.</p></div></div></div></section>`;
 
   V.shop = () => {
