@@ -187,12 +187,15 @@
   V.contact = () => `<section class="band"><div class="wrap"><span class="eyebrow">Contact</span><h1>Let’s plan your next project</h1>
     <p>Tell us what you are building. We reply with stock, prices and delivery time.</p>${CONTACT()}
     <div class="mapwrap reveal" id="mapbox">${MAPCARD()}</div>
-    <div class="split" style="margin-top:40px"><div><h2>Send an enquiry</h2><form class="form" id="contactf">
-      <label>Name<input id="xn" autocomplete="name" required></label><label>Mobile number<input id="xp" inputmode="numeric" autocomplete="tel" required></label>
+    <div class="split" style="margin-top:40px"><div><h2>Send an enquiry</h2><form class="form" id="contactf" data-t="${Date.now()}">
+      <p class="full small mut" style="margin:0">Fields marked <span class="req" aria-hidden="true">*</span> are required.</p>
+      <label><span>Name <span class="req" aria-hidden="true">*</span></span><input id="xn" autocomplete="name" required aria-required="true"></label><label><span>Mobile number <span class="req" aria-hidden="true">*</span></span><input id="xp" type="tel" inputmode="numeric" autocomplete="tel" maxlength="13" placeholder="10-digit mobile number" required aria-required="true"></label>
+      <label class="hp" aria-hidden="true">Leave this empty<input id="xw" name="website" tabindex="-1" autocomplete="off"></label>
       <label>Email (optional)<input id="xe" type="email" autocomplete="email"></label><label>City<input id="xc" autocomplete="address-level2"></label>
       <label>I am a<select id="xk"><option value="business">Business or EPC</option><option value="installer">Installer</option><option value="home">Homeowner</option><option value="quote">Dealer, bulk buyer</option></select></label>
       <label class="full">What do you need?<textarea id="xm" rows="4" placeholder="e.g. 50 kW structure, 10 DCDB, 500 m DC cable, delivery to Jaipur"></textarea></label>
-      <div class="full"><button class="pri">Send enquiry</button> <span id="contactmsg"></span></div></form></div>
+      <div class="full"><button class="pri">Send enquiry</button> <span id="contactmsg"></span></div>
+      <p class="full spamnote"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 2 4 5v6c0 5 3.4 9.4 8 11 4.6-1.6 8-6 8-11V5z" fill="#0b6b3a"/><path d="m8.5 12 2.5 2.5 4.5-5" stroke="#fff" stroke-width="2" fill="none"/></svg><span><b>Spam-protected.</b> This form blocks bots with a hidden trap and a speed check, rejects link spam, and allows 5 enquiries per 10 minutes from one connection. Your number is used only to reply to you and is never shared.</span></p></form></div>
       <div><h2>Follow us</h2><p>${esc(K.social)} on Facebook, Instagram, LinkedIn and X: the same name everywhere.</p><div class="social" style="--c:var(--ink)">${[['Facebook', 'https://www.facebook.com/sunnextgenllp'], ['Instagram', 'https://www.instagram.com/sunnextgenllp'], ['LinkedIn', 'https://www.linkedin.com/company/sunnextgenllp'], ['X', 'https://x.com/sunnextgenllp']].map(([n, u]) => `<a href="${u}" rel="noopener" style="color:var(--ink);border-color:var(--line)">${n}</a>`).join('')}</div>
       <h2 style="margin-top:28px">Visit us</h2><p>Ground Floor, Shop No. 6G, Nigam Complex, Rishi Nagar, Dhobi Ghaat Road, Hisar, Haryana 125001.</p></div></div></div></section>`;
 
@@ -433,7 +436,7 @@
       catch (err) { $('#leadmsg').innerHTML = `<span class="err">${esc(err.message)}</span>`; }
     });
     if (f.id === 'contactf') busy(btn, async () => {
-      try { await API.post('/api/leads', { ...vals({ name: 'xn', phone: 'xp', email: 'xe', city: 'xc', kind: 'xk', message: 'xm' }), source: 'contact page' }); f.reset(); $('#contactmsg').innerHTML = '<span class="okm">Thanks. We reply within one working day.</span>'; }
+      try { await API.post('/api/leads', { ...vals({ name: 'xn', phone: 'xp', email: 'xe', city: 'xc', kind: 'xk', message: 'xm', website: 'xw' }), t: Date.now() - (+f.dataset.t || 0), source: 'contact page' }); f.dataset.t = Date.now(); f.reset(); $('#contactmsg').innerHTML = '<span class="okm">Thanks. We reply within one working day.</span>'; }
       catch (err) { $('#contactmsg').innerHTML = `<span class="err">${esc(err.message)}</span>`; }
     });
     if (f.id === 'quotef') busy(btn, async () => {

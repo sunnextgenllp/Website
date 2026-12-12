@@ -107,8 +107,11 @@
     // ---- Section: leads, quotes, partners ------------------------------------
     ['POST', '/api/leads', async (repo, req) => {
       const b = req.body || {};
+      // Spam rules: a filled hidden field or a form sent within 3 seconds of opening is a bot; drop it quietly.
+      if (str(b.website, 200) || (typeof b.t === 'number' && b.t >= 0 && b.t < 3000)) return { lead: { id: 'ok' } };
       need(b, ['name', 'phone']);
       if (!isPhone(b.phone)) bad('Enter a 10-digit mobile number');
+      if ((String(b.message || '') + ' ' + String(b.name || '')).split(/https?:\/\/|www\./i).length > 3) bad('Please remove the web links from your message');
       if (b.pin && !isPin(b.pin)) bad('Enter a 6-digit PIN code');
       const lead = { id: repo.id(), createdAt: repo.now(), name: str(b.name, 80), phone: phone10(b.phone), email: str(b.email, 120),
         city: str(b.city, 60), pin: str(b.pin, 6), kind: ['home', 'business', 'installer', 'quote', 'surya-ghar'].includes(b.kind) ? b.kind : 'home',

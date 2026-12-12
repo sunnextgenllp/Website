@@ -13,7 +13,7 @@ const EMAIL = 'owner@store.example', PASS = 'test-pass-2468';
 const sent = [];                                  // fake mailer: keeps every email instead of sending
 const mediaDir = fs.mkdtempSync(path.join(os.tmpdir(), 'sn-media-'));
 before(() => new Promise(ok => {
-  srv = createServer({ dbFile: ':memory:', secret: 'test-secret', baseUrl: 'https://store.example', mediaDir, writeLimit: 1000,
+  srv = createServer({ dbFile: ':memory:', secret: 'test-secret', baseUrl: 'https://store.example', mediaDir, writeLimit: 1000, leadLimit: 1000,
     env: { ADMIN_EMAIL: EMAIL, ADMIN_PASSWORD: PASS }, mailer: { configured: true, send: m => sent.push(m) } });
   srv.listen(0, async () => {
     base = 'http://127.0.0.1:' + srv.address().port;
@@ -108,6 +108,11 @@ test('partner: apply, approve, log in, see dealer prices', async () => {
 
 test('leads and price edits are validated', async () => {
   assert.equal((await call('POST', '/api/leads', { name: 'X', phone: '123' })).status, 400);
+  // spam guards: honeypot and too-fast posts are dropped quietly, link spam is refused
+  assert.equal((await call('POST', '/api/leads', { name: 'Bot', phone: '9123456780', website: 'http://spam' })).body.lead.id, 'ok');
+  assert.equal((await call('POST', '/api/leads', { name: 'Bot', phone: '9123456780', t: 400 })).body.lead.id, 'ok');
+  assert.equal((await call('POST', '/api/leads', { name: 'Spam', phone: '9123456780', message: 'http://a.x http://b.x http://c.x' })).status, 400);
+  assert.notEqual((await call('POST', '/api/leads', { name: 'Ravi', phone: '9123456780', t: 9000 })).body.lead.id, 'ok');
   assert.equal((await call('POST', '/api/leads', { name: 'Ravi', phone: '9123456780', pin: '302001', billBand: 'Over 8000', kind: 'surya-ghar' })).status, 200);
   assert.equal((await call('PATCH', '/api/admin/products/bos-ek1', { price: -5 }, admin)).status, 400);
   const ok = await call('PATCH', '/api/admin/products/bos-ek1', { price: 2400, dealerPrice: 2100 }, admin);

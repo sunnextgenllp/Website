@@ -54,6 +54,14 @@ function createServer(opts = {}) {
     return h.length > (opts.writeLimit || 60);
   };
 
+  // Enquiries: at most 5 per connection per 10 minutes (spam guard).
+  const leadHits = new Map();
+  const leadLimited = ip => {
+    const now = Date.now(), h = (leadHits.get(ip) || []).filter(t => now - t < 6e5);
+    h.push(now); leadHits.set(ip, h);
+    return h.length > (opts.leadLimit || 5);
+  };
+
   // ---- Section: responses (gzip + ETag so repeat visits cost nothing) -------
   function send(req, res, status, body, type = 'application/json; charset=utf-8', extra = {}) {
     let buf = Buffer.isBuffer(body) ? body : Buffer.from(typeof body === 'string' ? body : JSON.stringify(body));
@@ -129,6 +137,7 @@ function createServer(opts = {}) {
     try {
       if (p.startsWith('/api/')) {
         if (req.method !== 'GET' && limited(req.socket.remoteAddress)) return send(req, res, 429, { error: 'Too many requests, try again in a few minutes' });
+        if (req.method === 'POST' && url.pathname === '/api/leads' && leadLimited(req.socket.remoteAddress)) return send(req, res, 429, { error: 'Too many enquiries from this connection. Please call or WhatsApp us instead.' });
         const sid = cookies(req)[COOKIE] || null;
         if (p.startsWith('/api/admin/') && req.method !== 'GET' && !sameOrigin(req)) return send(req, res, 403, { error: 'Blocked: request from another site' });
 

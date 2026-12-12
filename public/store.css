@@ -258,3 +258,7 @@ input[type=range].sunrange::-moz-range-thumb{width:30px;height:30px;border-radiu
 .maplabel span{font-size:.9rem;color:var(--mut,#5b6b60)}
 .maplabel em{font-style:normal;font-size:.85rem;font-weight:600;color:var(--brand,#0b6b3a)}
 @media (max-width:600px){.maplabel{left:12px;right:12px;top:12px;max-width:none;padding:10px 12px}.maplabel span{display:none}.mapwrap .btn{left:12px;right:12px;bottom:12px;text-align:center}}
+.req{color:#c62828;font-weight:700}
+.hp{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}
+.spamnote{display:flex;gap:10px;align-items:flex-start;margin:4px 0 0;padding:10px 12px;border-radius:12px;background:#eef6ec;border:1px solid #cfe3ca;font-size:13px;line-height:1.5;color:var(--ink)}
+.spamnote svg{flex:none;margin-top:2px}
