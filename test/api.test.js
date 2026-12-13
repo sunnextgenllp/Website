@@ -35,7 +35,7 @@ const buyer = { name: 'Test Buyer', phone: '9876543210', address: '12 Test Road'
 test('catalog shows retail prices and hides trade prices', async () => {
   const { status, body } = await call('GET', '/api/products');
   assert.equal(status, 200);
-  assert.equal(body.products.length, 27);
+  assert.equal(body.products.length, 102);
   const kit = body.products.find(p => p.sku === 'SNG-KIT2-HDG');
   assert.equal(kit.unitPrice, 9400);
   assert.equal(kit.dealerPrice, undefined);

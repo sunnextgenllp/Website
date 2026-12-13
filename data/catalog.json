@@ -139,13 +139,24 @@
   {
     "id": "bos-la-ese",
     "name": "ESE Type Lightning Arrester",
-    "category": "Earthing",
+    "category": "Lightning protection",
     "sku": "SNG-LA-ESE",
     "unit": "pcs",
     "gst": 18,
     "stock": 0,
     "desc": "Early streamer emission lightning arrester for solar plants and buildings.",
-    "slug": "ese-type-lightning-arrester"
+    "slug": "ese-type-lightning-arrester",
+    "images": [
+      {
+        "base": "img/products/ese-type-lightning-arrester",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "ESE lightning arrester"
+      }
+    ]
   },
   {
     "id": "bos-ek4",
@@ -185,14 +196,25 @@
   {
     "id": "bos-la-spike",
     "name": "Copper Spike Lightning Arrester",
-    "category": "Earthing",
+    "category": "Lightning protection",
     "sku": "SNG-LA-CU",
     "unit": "pcs",
     "gst": 18,
     "stock": 0,
-    "variants": "Single or multi-spike; 12 to 25 mm dia; 1 m and 2 m; copper, copper-bonded or GI",
+    "variants": "Single or multi-spike; 12, 14, 17 and 25 mm dia; 1 and 2 m; solid or hollow copper; rates on request",
     "desc": "Conventional (Franklin) rod lightning arrester for rooftops and solar plants, with base plate, to be bonded to a dedicated earth pit.",
-    "slug": "copper-spike-lightning-arrester"
+    "slug": "copper-spike-lightning-arrester",
+    "images": [
+      {
+        "base": "img/products/copper-spike-lightning-arrester",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "Copper multi-spike lightning arrester on a base"
+      }
+    ]
   },
   {
     "id": "bos-backfill",
@@ -204,7 +226,18 @@
     "stock": 0,
     "variants": "12.5 kg and 25 kg bags; rates on request",
     "desc": "Low-resistance backfill packed around the earthing electrode to keep earth resistance low through dry seasons. Replaces salt and charcoal.",
-    "slug": "earthing-backfill-compound"
+    "slug": "earthing-backfill-compound",
+    "images": [
+      {
+        "base": "img/products/earthing-backfill-compound",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "Bag of earthing backfill compound"
+      }
+    ]
   },
   {
     "id": "bos-pit-cover",
@@ -435,5 +468,1620 @@
     "variants": "Price is for 130x180x100; larger sizes need their own SKUs",
     "desc": "Weatherproof ABS or polycarbonate enclosure for solar wiring, ACDB and DCDB builds.",
     "slug": "abs-polycarbonate-junction-box"
+  },
+  {
+    "id": "sup-gi-strip-earthing-electrode-pipe-type",
+    "name": "GI Strip Earthing Electrode (Pipe Type)",
+    "category": "Earthing",
+    "sku": "SNG-EE-GI",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "48, 58, 76 and 88 mm dia; 1, 2 and 3 m; full strip or short strip; rates on request",
+    "desc": "Hot-dip galvanised pipe-type earthing electrode with terminal strip, for solar, home and industrial earth pits.",
+    "slug": "gi-strip-earthing-electrode-pipe-type",
+    "images": [
+      {
+        "base": "img/products/gi-strip-earthing-electrode-pipe-type",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "GI Strip Earthing Electrode (Pipe Type)"
+      }
+    ]
+  },
+  {
+    "id": "sup-copper-bonded-earthing-electrode",
+    "name": "Copper Bonded Earthing Electrode",
+    "category": "Earthing",
+    "sku": "SNG-EE-CB",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "48, 58, 76 and 88 mm dia; 1, 2 and 3 m; full strip or short strip; rates on request",
+    "desc": "Copper bonded pipe-type earthing electrode with terminal strip, for long life in corrosive soil.",
+    "slug": "copper-bonded-earthing-electrode",
+    "images": [
+      {
+        "base": "img/products/copper-bonded-earthing-electrode",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "Copper Bonded Earthing Electrode"
+      }
+    ]
+  },
+  {
+    "id": "sup-pure-copper-earthing-electrode",
+    "name": "Pure Copper Earthing Electrode",
+    "category": "Earthing",
+    "sku": "SNG-EE-CU",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "50 and 76 mm dia; 1, 2 and 3 m; full strip or short strip; rates on request",
+    "desc": "Pure copper pipe-type earthing electrode for the lowest earth resistance and longest life.",
+    "slug": "pure-copper-earthing-electrode"
+  },
+  {
+    "id": "sup-gi-earthing-rod",
+    "name": "GI Earthing Rod",
+    "category": "Earthing",
+    "sku": "SNG-ER-GI",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "12 to 40 mm dia; 1, 2 and 3 m; rates on request",
+    "desc": "Solid galvanised steel earthing rod with flat terminal, standard zinc coating.",
+    "slug": "gi-earthing-rod",
+    "images": [
+      {
+        "base": "img/products/gi-earthing-rod",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "GI Earthing Rod"
+      }
+    ]
+  },
+  {
+    "id": "sup-copper-bonded-earthing-rod",
+    "name": "Copper Bonded Earthing Rod",
+    "category": "Earthing",
+    "sku": "SNG-ER-CB",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "12 to 40 mm dia; 1, 2 and 3 m; standard, 100 micron and 250 micron copper; rates on request",
+    "desc": "Steel core earthing rod with a bonded copper layer, for solar plants and buildings.",
+    "slug": "copper-bonded-earthing-rod",
+    "images": [
+      {
+        "base": "img/products/copper-bonded-earthing-rod",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "Copper Bonded Earthing Rod"
+      }
+    ]
+  },
+  {
+    "id": "sup-pure-copper-earthing-rod",
+    "name": "Pure Copper Earthing Rod",
+    "category": "Earthing",
+    "sku": "SNG-ER-CU",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "12 to 40 mm dia; 1, 2 and 3 m; rates on request",
+    "desc": "Solid pure copper earthing rod with flat terminal.",
+    "slug": "pure-copper-earthing-rod",
+    "images": [
+      {
+        "base": "img/products/pure-copper-earthing-rod",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "Pure Copper Earthing Rod"
+      }
+    ]
+  },
+  {
+    "id": "sup-gi-earthing-plate",
+    "name": "GI Earthing Plate",
+    "category": "Earthing",
+    "sku": "SNG-EP-GI",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "600 x 600 or 300 x 300 mm; 3 or 6 mm thick; rates on request",
+    "desc": "Galvanised steel earth plate for plate-type earth pits.",
+    "slug": "gi-earthing-plate",
+    "images": [
+      {
+        "base": "img/products/gi-earthing-plate",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "GI Earthing Plate"
+      }
+    ]
+  },
+  {
+    "id": "sup-copper-bonded-earthing-plate",
+    "name": "Copper Bonded Earthing Plate",
+    "category": "Earthing",
+    "sku": "SNG-EP-CB",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "600 x 600 or 300 x 300 mm; 3 or 6 mm thick; rates on request",
+    "desc": "Copper bonded earth plate for plate-type earth pits.",
+    "slug": "copper-bonded-earthing-plate",
+    "images": [
+      {
+        "base": "img/products/copper-bonded-earthing-plate",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "Copper Bonded Earthing Plate"
+      }
+    ]
+  },
+  {
+    "id": "sup-pure-copper-earthing-plate",
+    "name": "Pure Copper Earthing Plate",
+    "category": "Earthing",
+    "sku": "SNG-EP-CU",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "600 x 600 or 300 x 300 mm; 3 or 6 mm thick; rates on request",
+    "desc": "Pure copper earth plate with copper strip, for plate-type earth pits.",
+    "slug": "pure-copper-earthing-plate",
+    "images": [
+      {
+        "base": "img/products/pure-copper-earthing-plate",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "Pure Copper Earthing Plate"
+      }
+    ]
+  },
+  {
+    "id": "sup-cast-iron-earthing-pit-cover",
+    "name": "Cast Iron Earthing Pit Cover",
+    "category": "Earthing",
+    "sku": "SNG-PIT-CI",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "300, 450, 500 and 600 mm; rates on request",
+    "desc": "Heavy cast iron cover for earth pits in driveways and work areas.",
+    "slug": "cast-iron-earthing-pit-cover",
+    "images": [
+      {
+        "base": "img/products/cast-iron-earthing-pit-cover",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "Cast Iron Earthing Pit Cover"
+      }
+    ]
+  },
+  {
+    "id": "sup-rcc-earthing-pit-cover",
+    "name": "RCC Earthing Pit Cover",
+    "category": "Earthing",
+    "sku": "SNG-PIT-RCC",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "300 and 333 mm, and 450 x 450 mm; rates on request",
+    "desc": "Reinforced concrete cover for earth pits.",
+    "slug": "rcc-earthing-pit-cover",
+    "images": [
+      {
+        "base": "img/products/rcc-earthing-pit-cover",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "RCC Earthing Pit Cover"
+      }
+    ]
+  },
+  {
+    "id": "sup-gi-earthing-strip",
+    "name": "GI Earthing Strip",
+    "category": "Earthing",
+    "sku": "SNG-ST-GI",
+    "unit": "kg",
+    "gst": 18,
+    "stock": 0,
+    "variants": "25x3, 25x5, 32x6, 40x6, 50x6 and 75x10 mm; rates on request",
+    "desc": "Galvanised flat strip to connect earth pits, lightning arresters and equipment.",
+    "slug": "gi-earthing-strip",
+    "images": [
+      {
+        "base": "img/products/gi-earthing-strip",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "GI Earthing Strip"
+      }
+    ]
+  },
+  {
+    "id": "sup-copper-bonded-earthing-strip",
+    "name": "Copper Bonded Earthing Strip",
+    "category": "Earthing",
+    "sku": "SNG-ST-CB",
+    "unit": "kg",
+    "gst": 18,
+    "stock": 0,
+    "variants": "25x3, 25x5, 32x6, 40x6, 50x6 and 75x10 mm; rates on request",
+    "desc": "Copper bonded flat strip for earthing and lightning protection runs.",
+    "slug": "copper-bonded-earthing-strip",
+    "images": [
+      {
+        "base": "img/products/copper-bonded-earthing-strip",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "Copper Bonded Earthing Strip"
+      }
+    ]
+  },
+  {
+    "id": "sup-pure-copper-earthing-strip",
+    "name": "Pure Copper Earthing Strip",
+    "category": "Earthing",
+    "sku": "SNG-ST-CU",
+    "unit": "kg",
+    "gst": 18,
+    "stock": 0,
+    "variants": "25x3, 25x5, 32x6, 40x6, 50x6 and 75x10 mm; rates on request",
+    "desc": "Pure copper flat strip for earthing and lightning protection runs.",
+    "slug": "pure-copper-earthing-strip",
+    "images": [
+      {
+        "base": "img/products/pure-copper-earthing-strip",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "Pure Copper Earthing Strip"
+      }
+    ]
+  },
+  {
+    "id": "sup-gi-solid-earthing-wire",
+    "name": "GI Solid Earthing Wire",
+    "category": "Earthing",
+    "sku": "SNG-SW-GI",
+    "unit": "kg",
+    "gst": 18,
+    "stock": 0,
+    "variants": "4, 6, 8 and 10 SWG; rates on request",
+    "desc": "Galvanised solid wire for earthing connections.",
+    "slug": "gi-solid-earthing-wire",
+    "images": [
+      {
+        "base": "img/products/gi-solid-earthing-wire",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "GI Solid Earthing Wire"
+      }
+    ]
+  },
+  {
+    "id": "sup-copper-bonded-solid-earthing-wire",
+    "name": "Copper Bonded Solid Earthing Wire",
+    "category": "Earthing",
+    "sku": "SNG-SW-CB",
+    "unit": "kg",
+    "gst": 18,
+    "stock": 0,
+    "variants": "8 and 10 SWG; rates on request",
+    "desc": "Copper bonded solid wire for earthing connections.",
+    "slug": "copper-bonded-solid-earthing-wire",
+    "images": [
+      {
+        "base": "img/products/copper-bonded-solid-earthing-wire",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "Copper Bonded Solid Earthing Wire"
+      }
+    ]
+  },
+  {
+    "id": "sup-pure-copper-solid-earthing-wire",
+    "name": "Pure Copper Solid Earthing Wire",
+    "category": "Earthing",
+    "sku": "SNG-SW-CU",
+    "unit": "kg",
+    "gst": 18,
+    "stock": 0,
+    "variants": "4, 6, 8 and 10 SWG; rates on request",
+    "desc": "Bare solid copper wire for earthing connections.",
+    "slug": "pure-copper-solid-earthing-wire",
+    "images": [
+      {
+        "base": "img/products/pure-copper-solid-earthing-wire",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "Pure Copper Solid Earthing Wire"
+      }
+    ]
+  },
+  {
+    "id": "sup-aluminium-solid-earthing-wire",
+    "name": "Aluminium Solid Earthing Wire",
+    "category": "Earthing",
+    "sku": "SNG-SW-AL",
+    "unit": "kg",
+    "gst": 18,
+    "stock": 0,
+    "variants": "8 and 10 SWG; rates on request",
+    "desc": "Solid aluminium wire for earthing connections.",
+    "slug": "aluminium-solid-earthing-wire",
+    "images": [
+      {
+        "base": "img/products/aluminium-solid-earthing-wire",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "Aluminium Solid Earthing Wire"
+      }
+    ]
+  },
+  {
+    "id": "sup-aluminium-earthing-wire-green-yellow",
+    "name": "Aluminium Earthing Wire (Green-Yellow)",
+    "category": "Earthing",
+    "sku": "SNG-EW-AL",
+    "unit": "coil",
+    "gst": 18,
+    "stock": 0,
+    "variants": "6, 10, 16 and 25 sq mm; rates on request",
+    "desc": "Multi-strand aluminium earthing conductor with green-yellow insulation.",
+    "slug": "aluminium-earthing-wire-green-yellow",
+    "images": [
+      {
+        "base": "img/products/aluminium-earthing-wire-green-yellow",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "Aluminium Earthing Wire (Green-Yellow)"
+      }
+    ]
+  },
+  {
+    "id": "sup-earth-pit-funnel-with-mesh",
+    "name": "Earth Pit Funnel with Mesh",
+    "category": "Earthing",
+    "sku": "SNG-FUN",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "48, 58 and 76 mm dia; rates on request",
+    "desc": "Funnel with GI wire mesh for watering the earth pit through the electrode pipe.",
+    "slug": "earth-pit-funnel-with-mesh",
+    "images": [
+      {
+        "base": "img/products/earth-pit-funnel-with-mesh",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "Earth Pit Funnel with Mesh"
+      }
+    ]
+  },
+  {
+    "id": "sup-brass-u-clamp",
+    "name": "Brass U Clamp",
+    "category": "Earthing",
+    "sku": "SNG-UCL",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "Rod to strip, rod to wire; rates on request",
+    "desc": "Brass clamp that joins the earthing rod to the strip or wire.",
+    "slug": "brass-u-clamp",
+    "images": [
+      {
+        "base": "img/products/brass-u-clamp",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "Brass U Clamp"
+      }
+    ]
+  },
+  {
+    "id": "sup-gi-perforated-earthing-pipe",
+    "name": "GI Perforated Earthing Pipe",
+    "category": "Earthing",
+    "sku": "SNG-PPIPE",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "48, 58 and 76 mm dia; 3 m; B-class with clamp; rates on request",
+    "desc": "Perforated galvanised pipe electrode for salt and charcoal earth pits.",
+    "slug": "gi-perforated-earthing-pipe",
+    "images": [
+      {
+        "base": "img/products/gi-perforated-earthing-pipe",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "GI Perforated Earthing Pipe"
+      }
+    ]
+  },
+  {
+    "id": "sup-ci-earthing-pipe",
+    "name": "CI Earthing Pipe",
+    "category": "Earthing",
+    "sku": "SNG-CIP",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "Heavy duty, 13 mm wall; rates on request",
+    "desc": "Cast iron earthing pipe for traditional earth pits.",
+    "slug": "ci-earthing-pipe",
+    "images": [
+      {
+        "base": "img/products/ci-earthing-pipe",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "CI Earthing Pipe"
+      }
+    ]
+  },
+  {
+    "id": "sup-earthing-salt",
+    "name": "Earthing Salt",
+    "category": "Earthing",
+    "sku": "SNG-SALT",
+    "unit": "bag",
+    "gst": 18,
+    "stock": 0,
+    "variants": "Common salt, by the bag; rates on request",
+    "desc": "Salt for traditional salt-and-charcoal earth pits.",
+    "slug": "earthing-salt",
+    "images": [
+      {
+        "base": "img/products/earthing-salt",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "Earthing Salt"
+      }
+    ]
+  },
+  {
+    "id": "sup-earthing-charcoal",
+    "name": "Earthing Charcoal",
+    "category": "Earthing",
+    "sku": "SNG-COAL",
+    "unit": "bag",
+    "gst": 18,
+    "stock": 0,
+    "variants": "By the bag; rates on request",
+    "desc": "Charcoal for traditional salt-and-charcoal earth pits.",
+    "slug": "earthing-charcoal",
+    "images": [
+      {
+        "base": "img/products/earthing-charcoal",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "Earthing Charcoal"
+      }
+    ]
+  },
+  {
+    "id": "sup-exothermic-welding-powder",
+    "name": "Exothermic Welding Powder",
+    "category": "Earthing",
+    "sku": "SNG-EXO-P",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "Per cartridge; rates on request",
+    "desc": "Powder for permanent exothermic (cad) welded earthing joints.",
+    "slug": "exothermic-welding-powder",
+    "images": [
+      {
+        "base": "img/products/exothermic-welding-powder",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "Exothermic Welding Powder"
+      }
+    ]
+  },
+  {
+    "id": "sup-exothermic-welding-mould",
+    "name": "Exothermic Welding Mould",
+    "category": "Earthing",
+    "sku": "SNG-EXO-M",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "Rod to strip, strip to strip and other joints; rates on request",
+    "desc": "Graphite mould for exothermic welded earthing joints.",
+    "slug": "exothermic-welding-mould",
+    "images": [
+      {
+        "base": "img/products/exothermic-welding-mould",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "Exothermic Welding Mould"
+      }
+    ]
+  },
+  {
+    "id": "sup-gi-spike-lightning-arrester",
+    "name": "GI Spike Lightning Arrester",
+    "category": "Lightning protection",
+    "sku": "SNG-LA-GI",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "12 to 25 mm dia; 1 and 2 m; rates on request",
+    "desc": "Galvanised multi-spike lightning arrester with base, for rooftops and solar plants.",
+    "slug": "gi-spike-lightning-arrester",
+    "images": [
+      {
+        "base": "img/products/gi-spike-lightning-arrester",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "GI Spike Lightning Arrester"
+      }
+    ]
+  },
+  {
+    "id": "sup-copper-bonded-lightning-arrester",
+    "name": "Copper Bonded Lightning Arrester",
+    "category": "Lightning protection",
+    "sku": "SNG-LA-CB",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "12 to 25 mm dia; 1 and 2 m; rates on request",
+    "desc": "Copper bonded multi-spike lightning arrester with base.",
+    "slug": "copper-bonded-lightning-arrester",
+    "images": [
+      {
+        "base": "img/products/copper-bonded-lightning-arrester",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "Copper Bonded Lightning Arrester"
+      }
+    ]
+  },
+  {
+    "id": "sup-lightning-strike-counter",
+    "name": "Lightning Strike Counter",
+    "category": "Lightning protection",
+    "sku": "SNG-LSC",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "6 digit; rates on request",
+    "desc": "Counts lightning strikes that reach the down conductor, for maintenance records.",
+    "slug": "lightning-strike-counter",
+    "images": [
+      {
+        "base": "img/products/lightning-strike-counter",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "Lightning Strike Counter"
+      }
+    ]
+  },
+  {
+    "id": "sup-gi-mast-for-lightning-arrester",
+    "name": "GI Mast for Lightning Arrester",
+    "category": "Lightning protection",
+    "sku": "SNG-MAST",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "48 mm dia; 1.5 to 7 m; with base plate; rates on request",
+    "desc": "Galvanised mast with base plate and stays that raises the arrester above the roof.",
+    "slug": "gi-mast-for-lightning-arrester",
+    "images": [
+      {
+        "base": "img/products/gi-mast-for-lightning-arrester",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "GI Mast for Lightning Arrester"
+      }
+    ]
+  },
+  {
+    "id": "sup-lps-cross-connector",
+    "name": "LPS Cross Connector",
+    "category": "Lightning protection",
+    "sku": "SNG-LPS-X",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "GI; rates on request",
+    "desc": "Joins two lightning protection conductors where they cross.",
+    "slug": "lps-cross-connector"
+  },
+  {
+    "id": "sup-lps-straight-connector",
+    "name": "LPS Straight Connector",
+    "category": "Lightning protection",
+    "sku": "SNG-LPS-S",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "GI; rates on request",
+    "desc": "Joins two lightning protection conductors in a straight run.",
+    "slug": "lps-straight-connector"
+  },
+  {
+    "id": "sup-lps-z-clamp-ss",
+    "name": "LPS Z Clamp (SS)",
+    "category": "Lightning protection",
+    "sku": "SNG-LPS-ZS",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "Stainless steel; rates on request",
+    "desc": "Holds the lightning protection conductor on parapets and edges.",
+    "slug": "lps-z-clamp-ss"
+  },
+  {
+    "id": "sup-lps-z-clamp-ppss",
+    "name": "LPS Z Clamp (PPSS)",
+    "category": "Lightning protection",
+    "sku": "SNG-LPS-ZP",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "PPSS; rates on request",
+    "desc": "Holds the lightning protection conductor on parapets and edges.",
+    "slug": "lps-z-clamp-ppss",
+    "images": [
+      {
+        "base": "img/products/lps-z-clamp-ppss",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "LPS Z Clamp (PPSS)"
+      }
+    ]
+  },
+  {
+    "id": "sup-lps-nylon-conductor-holder",
+    "name": "LPS Nylon Conductor Holder",
+    "category": "Lightning protection",
+    "sku": "SNG-LPS-NH",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "PPSS; rates on request",
+    "desc": "Nylon holder for the lightning protection conductor.",
+    "slug": "lps-nylon-conductor-holder"
+  },
+  {
+    "id": "sup-lps-roof-conductor-holder",
+    "name": "LPS Roof Conductor Holder",
+    "category": "Lightning protection",
+    "sku": "SNG-LPS-RH",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "PPSS; rates on request",
+    "desc": "Weighted holder that carries the conductor across flat roofs.",
+    "slug": "lps-roof-conductor-holder"
+  },
+  {
+    "id": "sup-lps-seam-clamp",
+    "name": "LPS Seam Clamp",
+    "category": "Lightning protection",
+    "sku": "SNG-LPS-SC",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "Pure copper, copper bonded or SS; rates on request",
+    "desc": "Clamp that fixes the conductor to metal roof seams.",
+    "slug": "lps-seam-clamp",
+    "images": [
+      {
+        "base": "img/products/lps-seam-clamp",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "LPS Seam Clamp"
+      }
+    ]
+  },
+  {
+    "id": "sup-lps-fixture",
+    "name": "LPS Fixture",
+    "category": "Lightning protection",
+    "sku": "SNG-LPS-FX",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "GI; rates on request",
+    "desc": "Fixing for the lightning protection system.",
+    "slug": "lps-fixture"
+  },
+  {
+    "id": "sup-lps-earth-stud",
+    "name": "LPS Earth Stud",
+    "category": "Lightning protection",
+    "sku": "SNG-LPS-ES",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "Pure copper, copper bonded or SS; rates on request",
+    "desc": "Stud that connects the down conductor to the earth system.",
+    "slug": "lps-earth-stud",
+    "images": [
+      {
+        "base": "img/products/lps-earth-stud",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "LPS Earth Stud"
+      }
+    ]
+  },
+  {
+    "id": "sup-solar-dc-copper-cable-rolls",
+    "name": "Solar DC Copper Cable (Rolls)",
+    "category": "Cables",
+    "sku": "SNG-DCW",
+    "unit": "roll",
+    "gst": 18,
+    "stock": 0,
+    "variants": "4, 6, 10 and 16 sq mm; rates on request",
+    "desc": "Multi-strand flexible copper DC cable in rolls, for panel strings and inverter runs.",
+    "slug": "solar-dc-copper-cable-rolls"
+  },
+  {
+    "id": "sup-pvc-conduit-pipe",
+    "name": "PVC Conduit Pipe",
+    "category": "Cable management",
+    "sku": "SNG-CON",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "20 and 25 mm dia; 3 m; rates on request",
+    "desc": "Rigid PVC conduit to protect cable runs.",
+    "slug": "pvc-conduit-pipe",
+    "images": [
+      {
+        "base": "img/products/pvc-conduit-pipe",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "PVC Conduit Pipe"
+      }
+    ]
+  },
+  {
+    "id": "sup-hdpe-flexible-pipe",
+    "name": "HDPE Flexible Pipe",
+    "category": "Cable management",
+    "sku": "SNG-HDPE",
+    "unit": "roll",
+    "gst": 18,
+    "stock": 0,
+    "variants": "14, 21 and 25 mm; rates on request",
+    "desc": "Black flexible corrugated pipe to protect cables on roofs and walls.",
+    "slug": "hdpe-flexible-pipe",
+    "images": [
+      {
+        "base": "img/products/hdpe-flexible-pipe",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "HDPE Flexible Pipe"
+      }
+    ]
+  },
+  {
+    "id": "sup-dwc-flexible-pipe",
+    "name": "DWC Flexible Pipe",
+    "category": "Cable management",
+    "sku": "SNG-DWC",
+    "unit": "roll",
+    "gst": 18,
+    "stock": 0,
+    "variants": "40, 50 and 63 mm; rates on request",
+    "desc": "Double wall corrugated pipe for buried cable runs.",
+    "slug": "dwc-flexible-pipe",
+    "images": [
+      {
+        "base": "img/products/dwc-flexible-pipe",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "DWC Flexible Pipe"
+      }
+    ]
+  },
+  {
+    "id": "sup-copper-lugs",
+    "name": "Copper Lugs",
+    "category": "Cable management",
+    "sku": "SNG-LUG",
+    "unit": "pkt",
+    "gst": 18,
+    "stock": 0,
+    "variants": "Pin, fork and ring 2.5 to 10 sq mm; tubular 16 to 70 sq mm; rates on request",
+    "desc": "Crimp copper lugs for cable terminations.",
+    "slug": "copper-lugs",
+    "images": [
+      {
+        "base": "img/products/copper-lugs",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "Copper Lugs"
+      }
+    ]
+  },
+  {
+    "id": "sup-pvc-cable-clip",
+    "name": "PVC Cable Clip",
+    "category": "Cable management",
+    "sku": "SNG-CLIP",
+    "unit": "pkt",
+    "gst": 18,
+    "stock": 0,
+    "variants": "16, 20, 25 and 40 mm; rates on request",
+    "desc": "Nail-in PVC clips for fixing cables and pipes.",
+    "slug": "pvc-cable-clip",
+    "images": [
+      {
+        "base": "img/products/pvc-cable-clip",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "PVC Cable Clip"
+      }
+    ]
+  },
+  {
+    "id": "sup-nylon-cable-tie",
+    "name": "Nylon Cable Tie",
+    "category": "Cable management",
+    "sku": "SNG-TIE",
+    "unit": "pkt",
+    "gst": 18,
+    "stock": 0,
+    "variants": "150 to 400 mm; rates on request",
+    "desc": "UV-resistant nylon ties for cable dressing.",
+    "slug": "nylon-cable-tie",
+    "images": [
+      {
+        "base": "img/products/nylon-cable-tie",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "Nylon Cable Tie"
+      }
+    ]
+  },
+  {
+    "id": "sup-stainless-steel-cable-tie",
+    "name": "Stainless Steel Cable Tie",
+    "category": "Cable management",
+    "sku": "SNG-TIE-SS",
+    "unit": "pkt",
+    "gst": 18,
+    "stock": 0,
+    "variants": "150 to 350 mm; rates on request",
+    "desc": "Stainless steel ties for long life outdoors.",
+    "slug": "stainless-steel-cable-tie",
+    "images": [
+      {
+        "base": "img/products/stainless-steel-cable-tie",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "Stainless Steel Cable Tie"
+      }
+    ]
+  },
+  {
+    "id": "sup-pvc-cable-duct",
+    "name": "PVC Cable Duct",
+    "category": "Cable management",
+    "sku": "SNG-DUCT",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "25x25, 30x25, 45x25, 45x45 and 45x60 mm; rates on request",
+    "desc": "Slotted PVC wiring duct for panels and control boxes.",
+    "slug": "pvc-cable-duct",
+    "images": [
+      {
+        "base": "img/products/pvc-cable-duct",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "PVC Cable Duct"
+      }
+    ]
+  },
+  {
+    "id": "sup-gi-cable-tray",
+    "name": "GI Cable Tray",
+    "category": "Cable management",
+    "sku": "SNG-TRAY-GI",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "1 m; 50 to 300 mm wide; 1.6 mm; rates on request",
+    "desc": "Perforated galvanised cable tray.",
+    "slug": "gi-cable-tray",
+    "images": [
+      {
+        "base": "img/products/gi-cable-tray",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "GI Cable Tray"
+      }
+    ]
+  },
+  {
+    "id": "sup-hot-dip-galvanised-cable-tray",
+    "name": "Hot-Dip Galvanised Cable Tray",
+    "category": "Cable management",
+    "sku": "SNG-TRAY-HD",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "1 m; 50 to 300 mm wide; 1.6 mm; rates on request",
+    "desc": "Perforated hot-dip galvanised cable tray for outdoor solar plants.",
+    "slug": "hot-dip-galvanised-cable-tray",
+    "images": [
+      {
+        "base": "img/products/hot-dip-galvanised-cable-tray",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "Hot-Dip Galvanised Cable Tray"
+      }
+    ]
+  },
+  {
+    "id": "sup-cable-ferrules",
+    "name": "Cable Ferrules",
+    "category": "Cable management",
+    "sku": "SNG-FER",
+    "unit": "pkt",
+    "gst": 18,
+    "stock": 0,
+    "variants": "0 to 9 and A to Z; by cable size; rates on request",
+    "desc": "Printed ferrules for marking wires.",
+    "slug": "cable-ferrules",
+    "images": [
+      {
+        "base": "img/products/cable-ferrules",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "Cable Ferrules"
+      }
+    ]
+  },
+  {
+    "id": "sup-pvc-sleeve",
+    "name": "PVC Sleeve",
+    "category": "Cable management",
+    "sku": "SNG-SLV",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "30 to 100 sq mm; rates on request",
+    "desc": "Coloured PVC sleeves for lug and cable end insulation.",
+    "slug": "pvc-sleeve",
+    "images": [
+      {
+        "base": "img/products/pvc-sleeve",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "PVC Sleeve"
+      }
+    ]
+  },
+  {
+    "id": "sup-pvc-pipe-bend-jointer-and-tee",
+    "name": "PVC Pipe Bend, Jointer and Tee",
+    "category": "Cable management",
+    "sku": "SNG-PJT",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "25 mm; rates on request",
+    "desc": "Fittings for PVC conduit runs.",
+    "slug": "pvc-pipe-bend-jointer-and-tee",
+    "images": [
+      {
+        "base": "img/products/pvc-pipe-bend-jointer-and-tee",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "PVC Pipe Bend, Jointer and Tee"
+      }
+    ]
+  },
+  {
+    "id": "sup-pvc-electrical-tape",
+    "name": "PVC Electrical Tape",
+    "category": "Cable management",
+    "sku": "SNG-TAPE",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "Red, green, yellow, black and blue; rates on request",
+    "desc": "Insulation tape for wiring work.",
+    "slug": "pvc-electrical-tape",
+    "images": [
+      {
+        "base": "img/products/pvc-electrical-tape",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "PVC Electrical Tape"
+      }
+    ]
+  },
+  {
+    "id": "sup-gi-solar-structure-channel",
+    "name": "GI Solar Structure Channel",
+    "category": "Structure parts",
+    "sku": "SNG-CH-GI",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "41 x 41 x 1.6 mm and other sizes; by length; rates on request",
+    "desc": "Galvanised strut channel for solar mounting structures.",
+    "slug": "gi-solar-structure-channel",
+    "images": [
+      {
+        "base": "img/products/gi-solar-structure-channel",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "GI Solar Structure Channel"
+      }
+    ]
+  },
+  {
+    "id": "sup-gi-mid-clamp",
+    "name": "GI Mid Clamp",
+    "category": "Structure parts",
+    "sku": "SNG-MCL",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "3 mm thick; rates on request",
+    "desc": "Clamp that holds two panels on the rail.",
+    "slug": "gi-mid-clamp",
+    "images": [
+      {
+        "base": "img/products/gi-mid-clamp",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "GI Mid Clamp"
+      }
+    ]
+  },
+  {
+    "id": "sup-gi-z-clamp-end-clamp",
+    "name": "GI Z Clamp (End Clamp)",
+    "category": "Structure parts",
+    "sku": "SNG-ZCL",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "3 mm thick; rates on request",
+    "desc": "Clamp that holds the last panel at the end of the rail.",
+    "slug": "gi-z-clamp-end-clamp",
+    "images": [
+      {
+        "base": "img/products/gi-z-clamp-end-clamp",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "GI Z Clamp (End Clamp)"
+      }
+    ]
+  },
+  {
+    "id": "sup-gi-base-plate",
+    "name": "GI Base Plate",
+    "category": "Structure parts",
+    "sku": "SNG-BP",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "3 mm thick; rates on request",
+    "desc": "Base plate that fixes the structure leg to the roof.",
+    "slug": "gi-base-plate",
+    "images": [
+      {
+        "base": "img/products/gi-base-plate",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "GI Base Plate"
+      }
+    ]
+  },
+  {
+    "id": "sup-gi-hanger-degree-clamp",
+    "name": "GI Hanger / Degree Clamp",
+    "category": "Structure parts",
+    "sku": "SNG-HNG",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "3 mm thick; rates on request",
+    "desc": "Angle clamp that sets the panel tilt.",
+    "slug": "gi-hanger-degree-clamp",
+    "images": [
+      {
+        "base": "img/products/gi-hanger-degree-clamp",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "GI Hanger / Degree Clamp"
+      }
+    ]
+  },
+  {
+    "id": "sup-gi-channel-jointer",
+    "name": "GI Channel Jointer",
+    "category": "Structure parts",
+    "sku": "SNG-JNT",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "40 mm; 3 mm thick; rates on request",
+    "desc": "Joins two channel lengths.",
+    "slug": "gi-channel-jointer",
+    "images": [
+      {
+        "base": "img/products/gi-channel-jointer",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "GI Channel Jointer"
+      }
+    ]
+  },
+  {
+    "id": "sup-gi-structure-leg",
+    "name": "GI Structure Leg",
+    "category": "Structure parts",
+    "sku": "SNG-LEG",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "80 x 40 mm; 500 to 1500 mm; rates on request",
+    "desc": "Slotted galvanised leg for rooftop structures.",
+    "slug": "gi-structure-leg",
+    "images": [
+      {
+        "base": "img/products/gi-structure-leg",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "GI Structure Leg"
+      }
+    ]
+  },
+  {
+    "id": "sup-dmc-insulator",
+    "name": "DMC Insulator",
+    "category": "Structure parts",
+    "sku": "SNG-DMC",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "25 to 50 mm dia; rates on request",
+    "desc": "Red DMC insulator for busbars and earthing strips.",
+    "slug": "dmc-insulator",
+    "images": [
+      {
+        "base": "img/products/dmc-insulator",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "DMC Insulator"
+      }
+    ]
+  },
+  {
+    "id": "sup-pvc-insulator-for-solar",
+    "name": "PVC Insulator for Solar",
+    "category": "Structure parts",
+    "sku": "SNG-PVCI",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "14 and 16 mm, black square; rates on request",
+    "desc": "Insulator for mounting conductors on solar structures.",
+    "slug": "pvc-insulator-for-solar",
+    "images": [
+      {
+        "base": "img/products/pvc-insulator-for-solar",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "PVC Insulator for Solar"
+      }
+    ]
+  },
+  {
+    "id": "sup-gi-nut-bolt",
+    "name": "GI Nut Bolt",
+    "category": "Fasteners",
+    "sku": "SNG-NB-GI",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "M8 to M12 with double washer; rates on request",
+    "desc": "Galvanised nut bolt sets for structures.",
+    "slug": "gi-nut-bolt",
+    "images": [
+      {
+        "base": "img/products/gi-nut-bolt",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "GI Nut Bolt"
+      }
+    ]
+  },
+  {
+    "id": "sup-ss-nut-bolt",
+    "name": "SS Nut Bolt",
+    "category": "Fasteners",
+    "sku": "SNG-NB-SS",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "M8 to M12 with double washer; rates on request",
+    "desc": "Stainless steel nut bolt sets for structures and clamps.",
+    "slug": "ss-nut-bolt",
+    "images": [
+      {
+        "base": "img/products/ss-nut-bolt",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "SS Nut Bolt"
+      }
+    ]
+  },
+  {
+    "id": "sup-brass-nut-bolt",
+    "name": "Brass Nut Bolt",
+    "category": "Fasteners",
+    "sku": "SNG-NB-BR",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "M8 to M12 with double washer; rates on request",
+    "desc": "Brass nut bolts for earthing connections.",
+    "slug": "brass-nut-bolt",
+    "images": [
+      {
+        "base": "img/products/brass-nut-bolt",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "Brass Nut Bolt"
+      }
+    ]
+  },
+  {
+    "id": "sup-anchor-fastener",
+    "name": "Anchor Fastener",
+    "category": "Fasteners",
+    "sku": "SNG-ANC",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "M10 GI and chrome plated; rates on request",
+    "desc": "Anchor bolt for fixing base plates to concrete.",
+    "slug": "anchor-fastener",
+    "images": [
+      {
+        "base": "img/products/anchor-fastener",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "Anchor Fastener"
+      }
+    ]
+  },
+  {
+    "id": "sup-screw-and-nylon-roll-plug",
+    "name": "Screw and Nylon Roll Plug",
+    "category": "Fasteners",
+    "sku": "SNG-SCR",
+    "unit": "pkt",
+    "gst": 18,
+    "stock": 0,
+    "variants": "35 and 40 mm; rates on request",
+    "desc": "Screws with nylon wall plugs.",
+    "slug": "screw-and-nylon-roll-plug",
+    "images": [
+      {
+        "base": "img/products/screw-and-nylon-roll-plug",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "Screw and Nylon Roll Plug"
+      }
+    ]
+  },
+  {
+    "id": "sup-ss-t-type-clamp",
+    "name": "SS T-Type Clamp",
+    "category": "Fasteners",
+    "sku": "SNG-TCL",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "50x3x165 and 50x6x210 mm; rates on request",
+    "desc": "Stainless steel T clamp.",
+    "slug": "ss-t-type-clamp"
+  },
+  {
+    "id": "sup-riber-clamp",
+    "name": "Riber Clamp",
+    "category": "Fasteners",
+    "sku": "SNG-RIB",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "8 to 32 mm; rates on request",
+    "desc": "Hose-type clamp for pipes and conductors.",
+    "slug": "riber-clamp"
+  },
+  {
+    "id": "sup-pu-foam",
+    "name": "PU Foam",
+    "category": "Fasteners",
+    "sku": "SNG-PUF",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "450 and 750 ml; rates on request",
+    "desc": "Expanding foam to seal cable entries through walls and roofs.",
+    "slug": "pu-foam",
+    "images": [
+      {
+        "base": "img/products/pu-foam",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "PU Foam"
+      }
+    ]
+  },
+  {
+    "id": "sup-fire-extinguisher",
+    "name": "Fire Extinguisher",
+    "category": "Safety",
+    "sku": "SNG-FIRE",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "ABC 4 kg and 9 kg; CO2 9 kg; rates on request",
+    "desc": "Fire extinguishers for inverter rooms and solar plants.",
+    "slug": "fire-extinguisher",
+    "images": [
+      {
+        "base": "img/products/fire-extinguisher",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "Fire Extinguisher"
+      }
+    ]
+  },
+  {
+    "id": "sup-fire-bucket-stand",
+    "name": "Fire Bucket Stand",
+    "category": "Safety",
+    "sku": "SNG-BKT",
+    "unit": "set",
+    "gst": 18,
+    "stock": 0,
+    "variants": "4 buckets with stand; rates on request",
+    "desc": "Sand bucket stand for plants and substations.",
+    "slug": "fire-bucket-stand",
+    "images": [
+      {
+        "base": "img/products/fire-bucket-stand",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "Fire Bucket Stand"
+      }
+    ]
+  },
+  {
+    "id": "sup-danger-plate",
+    "name": "Danger Plate",
+    "category": "Safety",
+    "sku": "SNG-DNG",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "250 x 200 and 150 x 200 mm; rates on request",
+    "desc": "Enamel danger board for electrical panels and plants.",
+    "slug": "danger-plate",
+    "images": [
+      {
+        "base": "img/products/danger-plate",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "Danger Plate"
+      }
+    ]
   }
 ]
