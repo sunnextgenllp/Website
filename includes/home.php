@@ -237,7 +237,14 @@ function sng_home_render() {
 			<h2>A Hisar company building the parts that hold solar together</h2>
 			<p>SunNext Gen LLP manufactures, trades and supplies solar structures and balance-of-system parts in bulk for EPC companies, installers, contractors, dealers, distributors and project buyers. Alongside supply, our team installs residential, commercial and industrial solar plants and runs panel-cleaning visits.</p>
 			<p>We are ISO 9001:2015 and ISO 14001:2015 certified, MSME (Udyam) registered, recognised by Startup India (DPIIT) and members of BNI, Pragati chapter.</p>
-			<a class="sh-link" href="<?php echo esc_url( home_url( '/about-us/' ) ); ?>">Our story and founder&rsquo;s message <?php echo sng_icon( 'arrow' ); ?></a>
+			<figure class="sh-founder">
+				<img src="<?php echo esc_url( plugins_url( 'images/founder-320.webp', SNG_KIT_FILE ) ); ?>" width="160" height="200" loading="lazy" decoding="async" alt="Neeraj Gupta, Director of SunNext Gen LLP">
+				<figcaption>
+					<blockquote>&ldquo;A successful business is built by understanding the people and industry we work with, and by doing our work with honesty and responsibility.&rdquo;</blockquote>
+					<b>Neeraj Gupta</b><span>Director, SunNext Gen LLP</span>
+					<a class="sh-link" href="<?php echo esc_url( home_url( '/about-us/' ) ); ?>">Our story and founder&rsquo;s message <?php echo sng_icon( 'arrow' ); ?></a>
+				</figcaption>
+			</figure>
 		</div>
 		<ul class="sh-about-cards">
 			<li><?php echo sng_icon( 'layers' ); ?><b>Products</b><span><?php echo (int) $count; ?>+ items across structures, boxes, cables, earthing, lightning protection and fasteners</span></li>

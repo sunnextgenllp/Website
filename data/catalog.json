@@ -10,7 +10,18 @@
   "gst": 18,
   "variants": "For 2 panels of 300–630 W; tilt 18–21°",
   "desc": "Complete rooftop kit for two solar panels in hot-dip galvanised iron. Includes C-channel legs and rafters, 3 U-channel purlins for wind strength, base plates, end and mid clamps, SS Allen bolts, fasteners, washers and a T-handle key.",
-  "slug": "hot-dip-gi-2-panel-mounting-structure-kit"
+  "slug": "hot-dip-gi-2-panel-mounting-structure-kit",
+  "images": [
+   {
+    "base": "img/products/gi-2-panel-structure-kit",
+    "widths": [
+     960
+    ],
+    "w": 960,
+    "h": 0,
+    "alt": "Hot-dip GI 2-panel solar mounting structure with C-channel rails, legs and base plates"
+   }
+  ]
  },
  {
   "id": "bos-kit2-pgi",
@@ -23,7 +34,18 @@
   "gst": 18,
   "variants": "Two sizes to be decided",
   "desc": "Lower-cost pre-galvanised U-channel kit for two solar panels, with clamps and fasteners. Suited to small homes, shops and off-grid systems.",
-  "slug": "pre-gi-u-channel-2-panel-mounting-structure-kit-budget"
+  "slug": "pre-gi-u-channel-2-panel-mounting-structure-kit-budget",
+  "images": [
+   {
+    "base": "img/products/ground-mount-structure",
+    "widths": [
+     960
+    ],
+    "w": 960,
+    "h": 0,
+    "alt": "Galvanised C-channel solar mounting structure with panels fitted"
+   }
+  ]
  },
  {
   "id": "bos-rooftop-kit",
@@ -372,7 +394,18 @@
   "gst": 18,
   "variants": "Price is for a single pair",
   "desc": "Male and female MC4 connector pair for 2.5–6 sq mm solar cable.",
-  "slug": "mc4-connector-pair"
+  "slug": "mc4-connector-pair",
+  "images": [
+   {
+    "base": "img/products/mc4-connector-pair",
+    "widths": [
+     800
+    ],
+    "w": 800,
+    "h": 0,
+    "alt": "MC4 male and female solar connector pair with crimp pins"
+   }
+  ]
  },
  {
   "id": "sp-dc-fuse",

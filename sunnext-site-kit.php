@@ -2,7 +2,7 @@
 /**
  * Plugin Name: SunNext Site Kit
  * Description: SunNext Gen brand colours for the Solak theme, trust and certificate sections, footer business details, and the SunNext product catalogue for WooCommerce.
- * Version:     1.2.0
+ * Version:     1.2.1
  * Author:      SunNext Gen LLP
  * Requires PHP: 7.4
  * Text Domain: sunnext-site-kit
