@@ -3,7 +3,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-const SNG_KIT_VERSION = '1.1.3';
+const SNG_KIT_VERSION = '1.2.0';
 const SNG_BATCH       = 12; // products per import step, keeps each request short
 
 /** Business details shown on the site. */
@@ -563,3 +563,5 @@ function sng_admin_page() {
 	submit_button( 'Re-run product import' );
 	echo '</form><p>Re-running updates names, prices and descriptions of products with a matching SKU and adds any that are missing. Photos already set are kept.</p></div>';
 }
+
+require dirname( SNG_KIT_FILE ) . '/includes/home.php';
