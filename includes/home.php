@@ -254,6 +254,45 @@ function sng_home_render() {
 		</ul>
 	</div>
 </section>
+<section class="sh-sec sh-main" id="sh-main">
+	<div class="sh-wrap">
+		<div class="sh-head">
+			<div><span class="sh-eyebrow">Our main products</span><h2>Structure, connectors and boxes, in bulk</h2><p class="sh-sub">The parts we supply most, with the specifications buyers ask for. Sizes and lengths can be customised on bulk orders.</p></div>
+			<a class="sh-link" href="<?php echo esc_url( sng_home_wa( 'Hello SunNext Gen, I need a bulk rate for: ' ) ); ?>" target="_blank" rel="noopener">Ask for a bulk rate <?php echo sng_icon( 'arrow' ); ?></a>
+		</div>
+		<div class="sh-main-grid">
+		<?php
+		$main = array(
+			array( 'SNG-CH-RP', 'Rafter and purlin channel', array( 'C or U section, 2 mm thick', 'Apollo make', '21 ft and 24 ft lengths', 'Custom length and size on bulk orders' ) ),
+			array( 'SNG-MCL', 'Mid and end clamps', array( 'Mid clamp, 3 mm thick', 'End (Z) clamp, 3 mm thick', 'For 30–40 mm panel frames' ), 'SNG-ZCL' ),
+			array( 'SNG-HNG', 'Degree hanger', array( '3 mm thick', 'Joins rafter to leg', 'Tilt angle to order' ) ),
+			array( 'SNG-BP', 'Base plate', array( 'C and U type', '2.5 mm thick standard', '5 mm thick on order' ) ),
+			array( 'SNG-SP-MC4', 'MC4 connectors', array( 'Micotek or WorldSunlight', '30 A, 1000 V DC, T2 to T5 types', '50 A, 1500 V DC available' ) ),
+			array( 'SNG-DCDB-11', 'ACDB and DCDB', array( 'Micotek or Havells make', 'ACDB single and three phase', 'DCDB 1-in 1-out, 2-in 2-out, 2-in 1-out, 3-in 1-out', '600 V and 1000 V DC, 32 A', 'DC fuse or DC MCB' ), 'SNG-ACDB-1P' ),
+		);
+		foreach ( $main as $m ) :
+			$pid  = wc_get_product_id_by_sku( $m[0] );
+			$prod = $pid ? wc_get_product( $pid ) : null;
+			$img  = $prod && $prod->get_image_id() ? wp_get_attachment_image( $prod->get_image_id(), 'woocommerce_thumbnail', false, array( 'loading' => 'lazy', 'alt' => $m[1] ) ) : '';
+			if ( ! $img && ! empty( $m[3] ) ) {
+				$alt = wc_get_product_id_by_sku( $m[3] );
+				$ap  = $alt ? wc_get_product( $alt ) : null;
+				$img = $ap && $ap->get_image_id() ? wp_get_attachment_image( $ap->get_image_id(), 'woocommerce_thumbnail', false, array( 'loading' => 'lazy', 'alt' => $m[1] ) ) : '';
+			}
+			$url = $prod ? get_permalink( $pid ) : sng_home_shop_url();
+			?>
+			<article class="sh-main-card">
+				<a class="sh-main-img" href="<?php echo esc_url( $url ); ?>"><?php echo $img ? $img : '<img src="' . esc_url( plugins_url( 'images/photo-soon.svg', SNG_KIT_FILE ) ) . '" alt="" loading="lazy" width="120" height="120">'; // phpcs:ignore ?></a>
+				<div>
+					<h3><a href="<?php echo esc_url( $url ); ?>"><?php echo esc_html( $m[1] ); ?></a></h3>
+					<ul><?php foreach ( $m[2] as $spec ) : ?><li><?php echo sng_icon( 'check' ); ?><?php echo esc_html( $spec ); ?></li><?php endforeach; ?></ul>
+					<a class="sh-main-wa" href="<?php echo esc_url( sng_home_wa( 'Hello SunNext Gen, please share your bulk rate for ' . $m[1] . '.' ) ); ?>" target="_blank" rel="noopener"><?php echo sng_icon( 'chat' ); ?>Get bulk rate</a>
+				</div>
+			</article>
+		<?php endforeach; ?>
+		</div>
+	</div>
+</section>
 <?php if ( $terms ) : ?>
 <section class="sh-sec sh-sec-cream" id="sh-range">
 	<div class="sh-wrap">

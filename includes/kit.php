@@ -3,7 +3,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-const SNG_KIT_VERSION = '1.2.1';
+const SNG_KIT_VERSION = '1.3.0';
 const SNG_BATCH       = 12; // products per import step, keeps each request short
 
 /** Business details shown on the site. */
@@ -201,7 +201,8 @@ function sng_certificates() {
 		$iso   = '' !== $c[3];
 		$thumb = sng_img( $c[0] . ( $iso ? '-400.webp' : '-800.webp' ) );
 		$full  = sng_img( $c[0] . ( $iso ? '-1200.webp' : '-1600.webp' ) );
-		$meta  = $iso ? '<small>Cert. no. ' . esc_html( $c[3] ) . ' &middot; valid to 5 July 2029</small>' : '';
+		$pdf   = $iso ? plugins_url( 'docs/sunnext-gen-llp-' . $c[0] . '-' . ( 'iso-45001' === $c[0] ? '2018' : '2015' ) . '.pdf', SNG_KIT_FILE ) : '';
+		$meta  = $iso ? '<small>Cert. no. ' . esc_html( $c[3] ) . ' &middot; valid to 5 July 2029</small><a class="sng-cert-pdf" href="' . esc_url( $pdf ) . '" target="_blank" rel="noopener">View PDF</a>' : '';
 		$out  .= '<figure class="sng-cert"><a href="' . $full . '" target="_blank" rel="noopener"><img src="' . $thumb . '" alt="' . esc_attr( $c[1] . ' certificate of SunNext Gen LLP' ) . '" loading="lazy" width="400" height="300"></a>'
 			. '<figcaption><b>' . esc_html( $c[1] ) . '</b><span>' . esc_html( $c[2] ) . '</span>' . $meta . '</figcaption></figure>';
 	}
@@ -584,6 +585,19 @@ add_action( 'init', function () {
 		return;
 	}
 	set_transient( 'sng_kit_photos_lock', 1, 120 );
+	// Products whose details changed in this version: refresh them (and create new ones).
+	$refresh = array( 'SNG-CH-RP', 'SNG-MCL', 'SNG-ZCL', 'SNG-HNG', 'SNG-BP', 'SNG-SP-MC4', 'SNG-ACDB-1P', 'SNG-ACDB-3P', 'SNG-DCDB-11', 'SNG-DCDB-22', 'SNG-DCDB-21', 'SNG-DCDB-31' );
+	foreach ( sng_catalog() as $p ) {
+		if ( in_array( $p['sku'], $refresh, true ) ) {
+			try {
+				sng_import_one( $p );
+			} catch ( \Throwable $e ) {
+				error_log( 'SunNext kit refresh ' . $p['sku'] . ': ' . $e->getMessage() ); // phpcs:ignore
+			}
+		}
+	}
+	delete_transient( 'sng_home_ids' );
+	sng_media_files();
 	foreach ( sng_catalog() as $p ) {
 		if ( empty( $p['images'][0] ) ) {
 			continue;
@@ -609,3 +623,37 @@ add_action( 'init', function () {
 		sng_purge_cache();
 	}
 }, 30 );
+
+/** Copies the certificates (PDF and image) into the media library once each. */
+function sng_media_files() {
+	$dir   = dirname( SNG_KIT_FILE );
+	$files = array(
+		'docs/sunnext-gen-llp-iso-9001-2015.pdf'   => 'ISO 9001:2015 certificate, SunNext Gen LLP (305026070620Q)',
+		'docs/sunnext-gen-llp-iso-14001-2015.pdf'  => 'ISO 14001:2015 certificate, SunNext Gen LLP (305026070621E)',
+		'docs/sunnext-gen-llp-iso-45001-2018.pdf'  => 'ISO 45001:2018 certificate, SunNext Gen LLP (305026070622HS)',
+		'images/iso-9001-1200.webp'                => 'ISO 9001:2015 certificate, SunNext Gen LLP',
+		'images/iso-14001-1200.webp'               => 'ISO 14001:2015 certificate, SunNext Gen LLP',
+		'images/iso-45001-1200.webp'               => 'ISO 45001:2018 certificate, SunNext Gen LLP',
+	);
+	require_once ABSPATH . 'wp-admin/includes/file.php';
+	require_once ABSPATH . 'wp-admin/includes/media.php';
+	require_once ABSPATH . 'wp-admin/includes/image.php';
+	foreach ( $files as $rel => $title ) {
+		$file = basename( $rel );
+		$src  = $dir . '/' . $rel;
+		if ( ! file_exists( $src ) || get_posts( array( 'post_type' => 'attachment', 'post_status' => 'any', 'meta_key' => '_sng_kit_file', 'meta_value' => $file, 'fields' => 'ids', 'numberposts' => 1 ) ) ) {
+			continue;
+		}
+		$tmp = wp_tempnam( $file );
+		copy( $src, $tmp );
+		$id = media_handle_sideload( array( 'name' => $file, 'tmp_name' => $tmp ), 0, $title );
+		if ( is_wp_error( $id ) ) {
+			@unlink( $tmp ); // phpcs:ignore
+			continue;
+		}
+		update_post_meta( $id, '_sng_kit_file', $file );
+		if ( 'webp' === pathinfo( $file, PATHINFO_EXTENSION ) ) {
+			update_post_meta( $id, '_wp_attachment_image_alt', $title );
+		}
+	}
+}
