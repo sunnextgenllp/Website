@@ -18,6 +18,8 @@
   async function makeDemoRepo() {
     const catalog = await (await fetch('data/catalog.json')).json();
     const S = ls.get(DEMO_KEY, null) || { products: catalog, customers: [], orders: [], leads: [], dealers: [], counter: 1000 };
+    // Photos added to the catalogue later reach a saved preview too (unless one was uploaded in the preview).
+    for (const c of catalog) { const x = S.products.find(p => p.sku === c.sku); if (x && c.images?.length && !x.images?.length) x.images = c.images; }
     const save = () => ls.set(DEMO_KEY, S);
     const rnd = n => Array.from(crypto.getRandomValues(new Uint8Array(n)), b => b.toString(16).padStart(2, '0')).join('').toUpperCase();
     const byId = (arr, k, v) => arr.find(x => x[k] === v) || null;

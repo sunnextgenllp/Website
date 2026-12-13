@@ -42,10 +42,11 @@ function open({ file, secret, notify = () => {} }) {
   try { db.exec('ALTER TABLE products ADD COLUMN images TEXT'); } catch { /* column exists */ }
   if (!db.prepare('SELECT COUNT(*) n FROM products').get().n) {
     const cat = JSON.parse(fs.readFileSync(path.join(__dirname, '..', 'data', 'catalog.json'), 'utf8'));
-    const ins = db.prepare(`INSERT INTO products (id,sku,slug,name,category,hsn,unit,price,dealer_price,dist_price,gst,stock,variants,descr)
-      VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?)`);
+    const ins = db.prepare(`INSERT INTO products (id,sku,slug,name,category,hsn,unit,price,dealer_price,dist_price,gst,stock,variants,descr,images)
+      VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)`);
     for (const p of cat) ins.run(p.id, p.sku, p.slug, p.name, p.category ?? null, p.hsn ?? null, p.unit ?? 'pcs',
-      p.price ?? null, p.dealerPrice ?? null, p.distPrice ?? null, p.gst ?? 18, p.stock ?? 0, p.variants ?? null, p.desc ?? null);
+      p.price ?? null, p.dealerPrice ?? null, p.distPrice ?? null, p.gst ?? 18, p.stock ?? 0, p.variants ?? null, p.desc ?? null,
+      p.images ? JSON.stringify(p.images) : null);
   }
 
   const prod = r => r && ({ id: r.id, sku: r.sku, slug: r.slug, name: r.name, category: r.category, hsn: r.hsn, unit: r.unit,

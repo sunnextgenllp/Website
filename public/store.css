@@ -311,3 +311,4 @@ input[type=range].sunrange::-moz-range-thumb{width:30px;height:30px;border-radiu
 @media (max-width:560px){.cattiles{grid-template-columns:1fr}}
 @media (prefers-reduced-motion:reduce){.cattile,.cattile img,.pathcard>img.bg{transition:none}}
 .cattile{background:var(--co-deep)}.photoband{background:var(--co-deep)}.noimg>.credit{display:none}
+.card .pic,.pd .pic{position:relative;overflow:hidden}.card .pic>img,.pd .pic>img{position:absolute;inset:0}

@@ -45,9 +45,10 @@ function productPage(p, base) {
   const url = `${base}/p/${p.slug}`;
   const ld = { '@context': 'https://schema.org', '@type': 'Product', name: p.name, sku: p.sku, category: p.category,
     description: p.desc, brand: { '@type': 'Brand', name: 'SunNext Gen' }, manufacturer: { '@id': base + '/#org' } };
-  const img = p.images?.[0];
+  const abs = i => i.base.startsWith('/') ? i : { ...i, base: '/' + i.base };
+  const img = p.images?.[0] && abs(p.images[0]);
   const imgUrl = img ? `${base}${img.base}-${img.widths[img.widths.length - 1]}.webp` : null;
-  if (img) ld.image = p.images.map(i => `${base}${i.base}-${i.widths[i.widths.length - 1]}.webp`);
+  if (img) ld.image = p.images.map(abs).map(i => `${base}${i.base}-${i.widths[i.widths.length - 1]}.webp`);
   if (p.price > 0) ld.offers = { '@type': 'Offer', priceCurrency: 'INR', price: C.round2(p.price * (1 + (p.gst ?? 18) / 100)),
     availability: 'https://schema.org/' + (p.stock > 0 ? 'InStock' : 'PreOrder'), url };
   return shell({
