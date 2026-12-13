@@ -3,7 +3,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-const SNG_KIT_VERSION = '1.2.0';
+const SNG_KIT_VERSION = '1.2.1';
 const SNG_BATCH       = 12; // products per import step, keeps each request short
 
 /** Business details shown on the site. */
@@ -565,3 +565,41 @@ function sng_admin_page() {
 }
 
 require dirname( SNG_KIT_FILE ) . '/includes/home.php';
+
+/* ------------------------------------------------------------------ */
+/* Attach newly bundled photos to products that still have none        */
+/* ------------------------------------------------------------------ */
+
+add_action( 'init', function () {
+	if ( get_option( 'sng_kit_photos' ) === SNG_KIT_VERSION || ! function_exists( 'wc_get_product_id_by_sku' ) ) {
+		return;
+	}
+	if ( get_transient( 'sng_kit_photos_lock' ) ) {
+		return;
+	}
+	set_transient( 'sng_kit_photos_lock', 1, 120 );
+	foreach ( sng_catalog() as $p ) {
+		if ( empty( $p['images'][0] ) ) {
+			continue;
+		}
+		$id = wc_get_product_id_by_sku( $p['sku'] );
+		$product = $id ? wc_get_product( $id ) : null;
+		if ( ! $product || $product->get_image_id() ) {
+			continue;
+		}
+		try {
+			$att = sng_attach( $p['images'][0], $p['name'] );
+			if ( $att ) {
+				$product->set_image_id( $att );
+				$product->save();
+			}
+		} catch ( \Throwable $e ) {
+			error_log( 'SunNext kit photo ' . $p['sku'] . ': ' . $e->getMessage() ); // phpcs:ignore
+		}
+	}
+	update_option( 'sng_kit_photos', SNG_KIT_VERSION, false );
+	delete_transient( 'sng_kit_photos_lock' );
+	if ( function_exists( 'sng_purge_cache' ) ) {
+		sng_purge_cache();
+	}
+}, 30 );
