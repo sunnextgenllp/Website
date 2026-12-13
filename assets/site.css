@@ -1,0 +1,102 @@
+/* SunNext Site Kit: SunNext Gen brand on the Solak theme */
+:root{
+  --theme-color:#0b6b3a!important;
+  --title-color:#023d1f!important;
+  --yellow-color:#f2c230!important;
+  --smoke-color:#f6f3e8!important;
+  --title-font:"Poppins",sans-serif!important;
+  --sng-forest:#023d1f;--sng-green:#0b6b3a;--sng-gold:#f2c230;--sng-cream:#fbf8ef;--sng-ink:#14251b;
+}
+h1,h2,h3,h4,.sec-title,.box-title,.hero-title{font-family:"Poppins",sans-serif!important;letter-spacing:-.01em}
+
+/* Buttons: green with a gold hover */
+.th-btn,.woocommerce .button,.woocommerce button.button,.woocommerce a.button,.single_add_to_cart_button{background-color:var(--sng-green)!important;border-color:var(--sng-green)!important;color:#fff!important}
+.th-btn:hover,.woocommerce .button:hover,.woocommerce a.button:hover,.single_add_to_cart_button:hover{background-color:var(--sng-gold)!important;border-color:var(--sng-gold)!important;color:var(--sng-forest)!important}
+.th-btn:before,.th-btn:after{background-color:var(--sng-gold)!important}
+
+/* Page banners and footer in forest green */
+.breadcumb-wrapper{background:linear-gradient(120deg,#023d1f 0%,#0b6b3a 100%)!important;border-bottom:4px solid var(--sng-gold)}
+.breadcumb-wrapper{padding:72px 0!important}
+.breadcumb-wrapper .breadcumb-content a,.breadcumb-wrapper .breadcumb-menu li:last-child{color:var(--sng-gold)!important}
+.elementor-95,.elementor-95 .elementor-element-2ebdc32,.elementor-95 .elementor-element-55baf13,.elementor-95 .elementor-element-55baf13>.e-con-inner{background-color:var(--sng-forest)!important}
+.elementor-95 .elementor-element-2ebdc32{border-top:4px solid var(--sng-gold)}
+.elementor-95 .elementor-element-2ebdc32 p,.elementor-95 .elementor-element-2ebdc32 li a{color:#d6e6dc!important}
+.elementor-95 .elementor-element-2ebdc32 li a:hover{color:var(--sng-gold)!important}
+.elementor-95 .elementor-element-2ebdc32 .th-social a,.elementor-95 .elementor-element-2ebdc32 a[class*=social]{background:#ffffff1a!important}
+
+.elementor-95 .elementor-element-6f3f84c,.elementor-95 .elementor-element-6f3f84c .copyright-wrap{background-color:#012a15!important}
+
+/* Sections we replace */
+.elementor-element-03d73e1,.elementor-element-1689562{display:none!important}
+
+/* Shared pieces */
+.sng-wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.sng-eyebrow{display:inline-block;font:700 13px/1 "Poppins",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--sng-green);background:#e6f2ea;border-radius:99px;padding:8px 14px;margin-bottom:14px}
+.sng-btn{display:inline-block;background:var(--sng-green);color:#fff!important;font:600 15px/1 "Poppins",sans-serif;padding:14px 22px;border-radius:99px;text-decoration:none;transition:background .2s,color .2s}
+.sng-btn:hover{background:var(--sng-gold);color:var(--sng-forest)!important}
+
+/* Trust bar under the hero */
+.sng-trust{background:var(--sng-forest);color:#fff;border-bottom:3px solid var(--sng-gold)}
+.sng-trust ul{display:flex;flex-wrap:wrap;gap:10px 28px;justify-content:center;list-style:none;margin:0;padding:18px 0}
+.sng-trust li{font:500 14px/1.4 "DM Sans",sans-serif;display:flex;gap:8px;align-items:center}
+.sng-trust li span{color:var(--sng-gold);font-weight:800}
+
+/* Certificates */
+.sng-certs{background:var(--sng-cream);padding:90px 0;text-align:center}
+.sng-certs h2{font-size:clamp(28px,3.4vw,44px);color:var(--sng-forest);margin:0 0 12px}
+.sng-lead{max-width:720px;margin:0 auto 40px;color:#4d5765}
+.sng-cert-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.sng-cert{margin:0;background:#fff;border:1px solid #e7e1cf;border-radius:18px;padding:14px 14px 18px;box-shadow:0 10px 30px #023d1f12;transition:transform .25s,box-shadow .25s}
+.sng-cert:hover{transform:translateY(-6px);box-shadow:0 18px 36px #023d1f22;border-color:var(--sng-gold)}
+.sng-cert img{width:100%;height:210px;object-fit:cover;object-position:top;border-radius:12px;display:block}
+.sng-cert figcaption{margin-top:12px;display:flex;flex-direction:column;gap:4px}
+.sng-cert b{font:700 17px/1.2 "Poppins",sans-serif;color:var(--sng-forest)}
+.sng-cert span{font-size:14px;color:#5b6570}
+
+/* Shop by category */
+.sng-cats{padding:90px 0}
+.sng-cats-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:34px;flex-wrap:wrap}
+.sng-cats h2{font-size:clamp(28px,3.4vw,44px);color:var(--sng-forest);margin:0}
+.sng-cat-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:20px}
+.sng-cat{display:flex;flex-direction:column;gap:6px;background:#fff;border:1px solid #e9e4d6;border-radius:18px;padding:14px;text-decoration:none;color:var(--sng-ink);transition:transform .25s,box-shadow .25s,border-color .25s}
+.sng-cat:hover{transform:translateY(-6px);box-shadow:0 18px 34px #023d1f1f;border-color:var(--sng-gold)}
+.sng-cat-img{display:block;aspect-ratio:4/3;background:#f4f1e6;border-radius:12px;overflow:hidden}
+.sng-cat-img img{width:100%;height:100%;object-fit:cover;display:block}
+.sng-cat b{font:700 17px/1.25 "Poppins",sans-serif;color:var(--sng-forest);margin-top:6px}
+.sng-cat span:last-child{color:var(--sng-green);font-weight:600;font-size:14px}
+
+/* Footer business details */
+.sng-foot{background:var(--sng-forest);color:#cfe3d6;border-top:1px solid #ffffff1f;padding:18px 0;text-align:center;font-size:14px;line-height:1.7}
+.sng-foot p{margin:2px 0}
+.sng-foot b{color:#fff}
+.sng-foot a{color:var(--sng-gold)!important;text-decoration:none}
+.sng-foot a:hover{text-decoration:underline}
+
+/* WooCommerce */
+.sng-por{color:#b3541e;font-weight:700}
+.sng-gst{color:#5b6570;font-weight:500}
+a.button.sng-ask,a.sng-ask{display:inline-flex;align-items:center;gap:6px;background:#1f9d55!important;border:0!important;color:#fff!important;font-weight:600;padding:12px 22px;border-radius:999px;text-decoration:none;line-height:1.2}
+a.button.sng-ask:hover,a.sng-ask:hover{background:var(--sng-forest)!important;color:var(--sng-gold)!important}
+.th-product .woocommerce-product-rating,.product-rating,.woocommerce-review-link,.solak-rating-section,.th-product .count{display:none!important}
+.sng-noimg{position:relative;display:block;aspect-ratio:4/3;width:100%;overflow:hidden;border-radius:12px}
+.sng-noimg img{width:100%;height:100%;object-fit:cover;display:block}
+.sng-noimg>span{position:absolute;left:0;right:0;bottom:14px;padding:0 14px;text-align:center;font:600 15px/1.3 "Poppins",sans-serif;color:var(--sng-forest)}
+.sng-noimg small{display:block;font:500 12px/1.6 "DM Sans",sans-serif;color:#7a7461;letter-spacing:.04em;text-transform:uppercase}
+.product-big-img .sng-noimg{max-width:520px;margin:0 auto}
+.sng-banner{text-align:center;padding:12px 0}
+.sng-banner .breadcumb-title{color:#fff!important;font:700 clamp(28px,4vw,46px)/1.15 "Poppins",sans-serif;margin:0 0 12px}
+.sng-banner .breadcumb-menu{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 0;color:#d7e9dd;font-size:15px}
+
+.sng-banner .breadcumb-menu a{color:#fff!important;text-decoration:none}
+.sng-banner .breadcumb-menu li:last-child{color:var(--sng-gold)!important}
+.sng-no-banner .breadcumb-wrapper{display:none!important}
+.sng-call{margin-left:10px;font-weight:600;color:var(--sng-green)}
+.woocommerce ul.products li.product img,.th-product .product-img img{background:#fff;object-fit:contain}
+
+@media (max-width:900px){.sng-cert-grid{grid-template-columns:repeat(2,1fr)}.sng-certs,.sng-cats{padding:64px 0}}
+@media (max-width:520px){.sng-cert-grid{grid-template-columns:1fr}.sng-cert img{height:240px}.sng-trust ul{justify-content:flex-start}}
+
+/* Hero: green-tinted photo so the heading reads clearly */
+.hero-3 .th-hero-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(2,61,31,.9) 0%,rgba(2,61,31,.62) 50%,rgba(2,61,31,.2) 100%);pointer-events:none}
+.hero-3 .hero-title{text-shadow:0 2px 18px rgba(0,0,0,.25)}
+.hero-3 .hero-title img[src=""]{display:none}
