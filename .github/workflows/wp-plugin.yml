@@ -1,0 +1,25 @@
+# Publishes only the WordPress plugin folder to the `wp-plugin` branch.
+# Hostinger pulls that branch into wp-content/plugins/sunnext-site-kit,
+# so the rest of this repository (store server, data) never reaches the website.
+name: Publish WordPress plugin branch
+
+on:
+  push:
+    branches: [main]
+    paths: ['wordpress/sunnext-site-kit/**', '.github/workflows/wp-plugin.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  split:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Split plugin folder into wp-plugin branch
+        run: |
+          git subtree split --prefix=wordpress/sunnext-site-kit -b wp-plugin
+          git push --force origin wp-plugin
