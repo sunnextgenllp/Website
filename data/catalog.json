@@ -56,7 +56,18 @@
     "stock": 0,
     "variants": "With or without energy meter",
     "desc": "Single-phase AC distribution box for home solar: MCB, AC SPD and RYB indication lamp; energy meter optional.",
-    "slug": "solar-acdb-single-phase-1-6-kw"
+    "slug": "solar-acdb-single-phase-1-6-kw",
+    "images": [
+      {
+        "base": "img/products/acdb-single-phase",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "Single phase solar ACDB with MCB and surge protector in a clear-lid box"
+      }
+    ]
   },
   {
     "id": "bos-acdb-3p",
@@ -97,7 +108,18 @@
     "stock": 0,
     "variants": "Fuse type / MCB type",
     "desc": "DC distribution box for one MPPT with DC SPD and fuse or MCB protection, for 1–3.5 kW systems.",
-    "slug": "solar-dcdb-1-in-1-out-1-3-5-kw"
+    "slug": "solar-dcdb-1-in-1-out-1-3-5-kw",
+    "images": [
+      {
+        "base": "img/products/dcdb-1in-1out",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "Solar DCDB with DC fuse and surge protector in a clear-lid box"
+      }
+    ]
   },
   {
     "id": "bos-dcdb-22",
@@ -157,6 +179,99 @@
         "w": 704,
         "h": 560,
         "alt": "Copper earthing rods with punched terminal plates, SunNext Gen LLP"
+      }
+    ]
+  },
+  {
+    "id": "bos-la-spike",
+    "name": "Copper Spike Lightning Arrester",
+    "category": "Earthing",
+    "sku": "SNG-LA-CU",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "Single or multi-spike; 12 to 25 mm dia; 1 m and 2 m; copper, copper-bonded or GI",
+    "desc": "Conventional (Franklin) rod lightning arrester for rooftops and solar plants, with base plate, to be bonded to a dedicated earth pit.",
+    "slug": "copper-spike-lightning-arrester"
+  },
+  {
+    "id": "bos-backfill",
+    "name": "Earthing Backfill Compound",
+    "category": "Earthing",
+    "sku": "SNG-BFC",
+    "unit": "bag",
+    "gst": 18,
+    "stock": 0,
+    "variants": "12.5 kg and 25 kg bags; rates on request",
+    "desc": "Low-resistance backfill packed around the earthing electrode to keep earth resistance low through dry seasons. Replaces salt and charcoal.",
+    "slug": "earthing-backfill-compound"
+  },
+  {
+    "id": "bos-pit-cover",
+    "name": "Polypropylene Earthing Pit Cover",
+    "category": "Earthing",
+    "sku": "SNG-PIT-PP",
+    "unit": "pcs",
+    "gst": 18,
+    "stock": 0,
+    "variants": "Round 150, 200 and 300 mm; square 300 × 300 and 450 × 450 mm",
+    "desc": "Heavy plastic chamber and lid that marks and protects the earth pit, so the electrode can be inspected and tested.",
+    "slug": "polypropylene-earthing-pit-cover",
+    "images": [
+      {
+        "base": "img/products/earthing-pit-cover",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "Round black earthing pit chamber with green lid"
+      }
+    ]
+  },
+  {
+    "id": "bos-earth-wire",
+    "name": "Copper Earthing Wire (Green-Yellow)",
+    "category": "Earthing",
+    "sku": "SNG-EW-CU",
+    "unit": "coil",
+    "gst": 18,
+    "stock": 0,
+    "variants": "4, 6, 10, 16, 25 sq mm and larger; 90 to 100 m coils; rates on request",
+    "desc": "Multi-strand copper earthing conductor with green-yellow insulation, to bond panels, structure, inverter and ACDB/DCDB to the earth pit.",
+    "slug": "copper-earthing-wire",
+    "images": [
+      {
+        "base": "img/products/copper-earthing-wire",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "Green and yellow copper earthing wire with stripped copper strands"
+      }
+    ]
+  },
+  {
+    "id": "bos-ac-cable",
+    "name": "AC Flexible Copper Cable (FR PVC)",
+    "category": "Cables",
+    "sku": "SNG-ACC",
+    "unit": "coil",
+    "gst": 18,
+    "stock": 0,
+    "variants": "0.75 to 95 sq mm, red, yellow, blue and black; 90 m coils; rates on request",
+    "desc": "Multi-strand flexible copper wire for the AC side of a solar plant: inverter to ACDB, ACDB to meter and building wiring.",
+    "slug": "ac-flexible-copper-cable",
+    "images": [
+      {
+        "base": "img/products/ac-flexible-cable",
+        "widths": [
+          480
+        ],
+        "w": 480,
+        "h": 360,
+        "alt": "Coils of red, blue, yellow and black flexible copper wire"
       }
     ]
   },

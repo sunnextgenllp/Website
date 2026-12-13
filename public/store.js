@@ -122,9 +122,9 @@
     <div class="cattiles">${[
       ['structures', 'Structure kits', 'Mounting structures', 'GI channels, purlins, base plates and clamps'],
       ['mc4', 'Cables', 'DC cable and MC4', 'UV-rated solar DC cable sets with MC4 connectors'],
-      ['cable', null, 'AC cable and wires', 'Copper and aluminium AC cable and wires, rates on request'],
+      ['cable', 'Cables', 'AC cable and wires', 'Flexible copper AC cable and green-yellow earthing wire'],
       ['breakers', 'ACDB / DCDB', 'ACDB and DCDB', 'Single and three phase boxes with MCB, SPD and fuses'],
-      ['lightning', 'Earthing', 'Earthing and lightning arresters', 'Earthing rods, earthing kits and ESE lightning arresters'],
+      ['lightning', 'Earthing', 'Earthing and lightning arresters', 'Earthing rods, backfill, pit covers and lightning arresters'],
       ['wiring', 'Accessories', 'Installer accessories', 'Crimp tools, cable ties, MC4 packs and spares']
     ].map(([k, cat, t, d]) => { const n = cat ? S.products.filter(p => p.category === cat).length : 0;
       return `<a class="cattile" href="${cat ? '#shop' : '#contact'}"${cat ? ` data-cat="${esc(cat)}"` : ''}>${usp(k)}<span class="shade"></span><span class="txt"><b>${esc(t)}</b><span>${esc(d)}</span><em>${cat ? n + ' parts →' : 'Ask for rates →'}</em></span>${ucredit(k)}</a>`; }).join('')}</div></div></section>

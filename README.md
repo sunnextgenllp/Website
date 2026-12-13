@@ -6,7 +6,7 @@ An online store for SunNext Gen's structures and rooftop parts. It has three par
 - **Back office:** where the owner runs orders, leads, partners and prices.
 - **API:** the server behind both.
 
-The catalog is the 22 products in the SunNext CRM, with the prices set on 12 Dec 2026.
+The catalog is the 22 products in the SunNext CRM, with the prices set on 12 Dec 2026, plus 5 earthing and cable products added from the supplier range (rates on request).
 
 It needs Node 22.5 or later and uses Node's built-in web server and SQLite database. Two optional packages add extras: **sharp** turns uploaded photos into fast WebP sizes, and **nodemailer** sends email. Without them the store still runs, but photo upload and email are off.
 

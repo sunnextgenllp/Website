@@ -35,12 +35,14 @@ const buyer = { name: 'Test Buyer', phone: '9876543210', address: '12 Test Road'
 test('catalog shows retail prices and hides trade prices', async () => {
   const { status, body } = await call('GET', '/api/products');
   assert.equal(status, 200);
-  assert.equal(body.products.length, 22);
+  assert.equal(body.products.length, 27);
   const kit = body.products.find(p => p.sku === 'SNG-KIT2-HDG');
   assert.equal(kit.unitPrice, 9400);
   assert.equal(kit.dealerPrice, undefined);
   assert.equal(kit.distPrice, undefined);
   assert.equal(body.products.find(p => p.sku === 'SNG-EK1').unitPrice, null);
+  assert.equal(body.products.find(p => p.sku === 'SNG-ACC').unitPrice, null);
+  assert.equal(body.products.find(p => p.sku === 'SNG-ACDB-1P').images[0].base, 'img/products/acdb-single-phase');
 });
 
 test('kit builder sizes a 3 kW single-phase roof', async () => {
