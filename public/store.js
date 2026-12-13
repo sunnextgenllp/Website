@@ -118,14 +118,24 @@
       <a class="story" href="#surya-ghar">${sitePhoto('rooftops')}<span class="shade"></span><span class="txt"><span class="tag">Homes · 1 to 10 kW</span><b>Rooftops like these, street after street</b><span class="more">Small structures, DCDB, earthing and MC4 for PM Surya Ghar homes <i>→</i></span></span>${credit('rooftops')}</a>
       <a class="story" href="#contact">${sitePhoto('bhadla')}<span class="shade"></span><span class="txt"><span class="tag">EPC and utility · MW scale</span><b>Parks that stretch to the horizon</b><span class="more">Bulk GI channels, purlins, cable trays and fasteners with one invoice <i>→</i></span></span>${credit('bhadla')}</a>
     </div></div></section>
+  <section class="band reveal"><div class="wrap"><span class="eyebrow">Shop by category</span><h2>Everything between the panel and the grid</h2>
+    <div class="cattiles">${[
+      ['structures', 'Structure kits', 'Mounting structures', 'GI channels, purlins, base plates and clamps'],
+      ['mc4', 'Cables', 'DC cable and MC4', 'UV-rated solar DC cable sets with MC4 connectors'],
+      ['cable', null, 'AC cable and wires', 'Copper and aluminium AC cable and wires, rates on request'],
+      ['breakers', 'ACDB / DCDB', 'ACDB and DCDB', 'Single and three phase boxes with MCB, SPD and fuses'],
+      ['lightning', 'Earthing', 'Earthing and lightning arresters', 'Earthing rods, earthing kits and ESE lightning arresters'],
+      ['wiring', 'Accessories', 'Installer accessories', 'Crimp tools, cable ties, MC4 packs and spares']
+    ].map(([k, cat, t, d]) => { const n = cat ? S.products.filter(p => p.category === cat).length : 0;
+      return `<a class="cattile" href="${cat ? '#shop' : '#contact'}"${cat ? ` data-cat="${esc(cat)}"` : ''}>${usp(k)}<span class="shade"></span><span class="txt"><b>${esc(t)}</b><span>${esc(d)}</span><em>${cat ? n + ' parts →' : 'Ask for rates →'}</em></span>${ucredit(k)}</a>`; }).join('')}</div></div></section>
   <section class="band panelband reveal"><div class="wrap slider"><div class="row" style="justify-content:space-between;align-items:end"><div><span class="eyebrow">Ready to ship</span><h2>Order online today</h2></div>
     <div class="nav2"><button data-slide="-1" aria-label="Previous products">←</button><button data-slide="1" aria-label="Next products">→</button></div></div>
     <div class="track" id="ptrack" tabindex="0" aria-label="Products with online prices">${ready.map(card).join('')}</div></div></section>
 
   <section class="band reveal"><div class="wrap"><span class="eyebrow">Choose your path</span><h2>Who is starting the adventure?</h2><div class="paths">
-    <a class="pathcard" href="#surya-ghar"><span class="tag">Homeowner</span><h3>Power my home</h3><p>1 to 3 kW PM Surya Ghar parts lists, sized from your bill, with a call back from our team.</p><span class="go">Plan my rooftop →</span></a>
-    <a class="pathcard" href="#partner"><span class="tag">Installer or EPC</span><h3>Unlock trade prices</h3><p>Apply once. Approved partners see dealer or distributor prices on every product.</p><span class="go">Apply as a partner →</span></a>
-    <a class="pathcard" href="#contact"><span class="tag">Dealer or bulk buyer</span><h3>Stock the whole range</h3><p>Structures, channels, boxes, earthing and cables in bulk, from one supplier and one invoice.</p><span class="go">Ask for a bulk quote →</span></a></div></div></section>
+    <a class="pathcard" href="#surya-ghar">${usp('rooftopIndia', { cls: 'bg' })}<span class="tag">Homeowner</span><h3>Power my home</h3><p>1 to 3 kW PM Surya Ghar parts lists, sized from your bill, with a call back from our team.</p><span class="go">Plan my rooftop →</span></a>
+    <a class="pathcard" href="#partner">${usp('installer', { cls: 'bg' })}<span class="tag">Installer or EPC</span><h3>Unlock trade prices</h3><p>Apply once. Approved partners see dealer or distributor prices on every product.</p><span class="go">Apply as a partner →</span></a>
+    <a class="pathcard" href="#contact">${usp('farm', { cls: 'bg' })}<span class="tag">Dealer or bulk buyer</span><h3>Stock the whole range</h3><p>Structures, channels, boxes, earthing and cables in bulk, from one supplier and one invoice.</p><span class="go">Ask for a bulk quote →</span></a></div></div></section>
 
   <section class="band dark reveal"><div class="wrap founder"><img src="img/neeraj-gupta-480.webp" srcset="img/neeraj-gupta-480.webp 480w, img/neeraj-gupta-960.webp 960w" sizes="320px" width="480" height="480" alt="Neeraj Gupta, Partner, SunNext Gen LLP" loading="lazy">
     <div><span class="eyebrow">A message from our partner</span><h2>One roof for every solar part</h2>
@@ -135,8 +145,8 @@
   <section class="band reveal"><div class="wrap split"><div><span class="eyebrow">Questions</span><h2>Before you start</h2><p>Still unsure? Call <a href="tel:+919896632882">${esc(K.phone)}</a> or <a href="#contact">send us a message</a>.</p></div>
     <div class="faq">${FAQ.map(([q, a]) => `<details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div></div></section>
 
-  <section class="band sunband reveal"><div class="wrap split"><div><h2>Need a price for a full project?</h2><p>Send your kW, location and parts list. We reply with a quote on WhatsApp or email.</p></div>
-    <div class="row" style="justify-content:flex-end;align-self:center"><a class="btn" href="https://wa.me/91${esc(K.whatsapp)}" rel="noopener">WhatsApp us</a><a class="btn" href="#contact">Get a quote</a></div></div></section>`;
+  <section class="band sunband photoband reveal">${usp('cityDusk', { ar: '3:1', sizes: '100vw', cls: 'bg' })}<div class="wrap split"><div><h2>Need a price for a full project?</h2><p>Send your kW, location and parts list. We reply with a quote on WhatsApp or email.</p></div>
+    <div class="row" style="justify-content:flex-end;align-self:center"><a class="btn" href="https://wa.me/91${esc(K.whatsapp)}" rel="noopener">WhatsApp us</a><a class="btn" href="#contact">Get a quote</a></div></div>${ucredit('cityDusk')}</section>`;
   };
 
   const FAQ = [
@@ -179,6 +189,24 @@
   };
   const sitePhoto = (k, sizes = '(max-width:800px) 100vw, 50vw', eager) => { const p = PHOTOS[k];
     return `<img src="${p.src}-800.webp" srcset="${p.src}-800.webp 800w, ${p.src}-1600.webp 1600w" sizes="${sizes}" width="${p.w}" height="${p.h}" alt="${esc(p.alt)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`; };
+  // Unsplash photos are shown from Unsplash's own image server, as its API terms require, with the photographer credited.
+  const UNSPLASH = {
+    rooftopIndia: { raw: 'https://images.unsplash.com/photo-1793028033309-0ffa7478c92f?ixlib=rb-4.1.0', by: "Zoshua Colah", byUrl: 'https://unsplash.com/@zoshuacolah', page: 'https://unsplash.com/photos/podar-international-school-in-navi-mumbai-K5Mw_ZUoRPc', alt: "Rooftop solar panels on a school building in Mumbai, India" },
+    structures: { raw: 'https://images.unsplash.com/photo-1711884272371-cd61f372e2cb?ixlib=rb-4.1.0', by: "Vignesh K", byUrl: 'https://unsplash.com/@vgnes', page: 'https://unsplash.com/photos/a-group-of-metal-structures-in-the-middle-of-a-dirt-field-PhCh5JDmUQA', alt: "Solar mounting structures being erected at a ground-mounted plant in India" },
+    installer: { raw: 'https://images.unsplash.com/photo-1719848576338-9516ba7ccd8b?ixlib=rb-4.1.0', by: "Siwawut Phoophinyo", byUrl: 'https://unsplash.com/@phoophinyo', page: 'https://unsplash.com/photos/a-man-in-a-hardhat-working-on-a-solar-panel-JlhvFEVMwng', alt: "Installer in a hard hat fixing solar panels on a rooftop array" },
+    wiring: { raw: 'https://images.unsplash.com/photo-1754620906703-496ec2451744?ixlib=rb-4.1.0', by: "Florida Solar Fix", byUrl: 'https://unsplash.com/@floridasolarfix', page: 'https://unsplash.com/photos/worker-installs-electrical-components-on-a-roof-CHTCoA75aPI', alt: "Technician wiring solar components on a rooftop" },
+    mc4: { raw: 'https://images.unsplash.com/photo-1754620906555-ba341e4a8c25?ixlib=rb-4.1.0', by: "Florida Solar Fix", byUrl: 'https://unsplash.com/@floridasolarfix', page: 'https://unsplash.com/photos/solar-panel-connectors-and-wiring-on-a-roof-Y2MBLfhp2-w', alt: "MC4 connectors and DC cables under a rooftop solar panel" },
+    cable: { raw: 'https://images.unsplash.com/photo-1518181835702-6eef8b4b2113?ixlib=rb-4.1.0', by: "Steve A Johnson", byUrl: 'https://unsplash.com/@steve_j', page: 'https://unsplash.com/photos/gray-and-white-rolled-cable-hokONTrHIAQ', alt: "Coiled electrical cable" },
+    breakers: { raw: 'https://images.unsplash.com/photo-1576446470246-499c738d1c8e?ixlib=rb-4.1.0', by: "Mark Kats", byUrl: 'https://unsplash.com/@bulava92', page: 'https://unsplash.com/photos/white-circuit-breakers-oj1zW_PNI4k', alt: "Row of MCB circuit breakers inside a distribution board" },
+    lightning: { raw: 'https://images.unsplash.com/photo-1594760467013-64ac2b80b7d3?ixlib=rb-4.1.0', by: "Johannes Plenio", byUrl: 'https://unsplash.com/@jplenio', page: 'https://unsplash.com/photos/lightning-strike-on-cloudy-sky-during-night-time-ESL1rIs9j48', alt: "Lightning strikes from storm clouds at night" },
+    cityDusk: { raw: 'https://images.unsplash.com/photo-1576156019435-98da96d6fce6?ixlib=rb-4.1.0', by: "Vivek Doshi", byUrl: 'https://unsplash.com/@wildandbeyondbyvivek', page: 'https://unsplash.com/photos/white-concrete-houses-during-golden-hour-CQLfs917F3Y', alt: "Houses in an Indian city at golden hour" },
+    farm: { raw: 'https://images.unsplash.com/photo-1497435334941-8c899ee9e8e9?ixlib=rb-4.1.0', by: "Andreas Gücklhorn", byUrl: 'https://unsplash.com/@draufsicht', page: 'https://unsplash.com/photos/aerial-photography-of-grass-field-with-blue-solar-panels-Ilpf2eUPpUE', alt: "Aerial view of a ground-mounted solar farm" }
+  };
+  const UTM = 'utm_source=sunnext_gen_website&utm_medium=referral';
+  const usp = (k, { ar = '3:2', sizes = '(max-width:700px) 100vw, 33vw', cls = '' } = {}) => { const p = UNSPLASH[k];
+    const u = w => `${p.raw}&w=${w}&q=70&fm=webp&fit=crop&ar=${ar}`;
+    return `<img${cls ? ` class="${cls}"` : ''} src="${u(800)}" srcset="${u(480)} 480w, ${u(800)} 800w, ${u(1200)} 1200w" sizes="${sizes}" alt="${esc(p.alt)}" loading="lazy" decoding="async" onerror="this.parentNode.classList.add('noimg');this.remove()">`; };
+  const ucredit = k => `<span class="credit">Photo: ${esc(UNSPLASH[k].by)} / Unsplash</span>`;
   const credit = k => `<span class="credit">Photo: ${esc(PHOTOS[k].by)} · ${esc(PHOTOS[k].lic)}</span>`;
 
   // Drawn map card first; the live Google map loads only when asked (faster page, works where embeds are blocked).
@@ -201,8 +229,9 @@
     <a href="${esc(K.maps.url)}" rel="noopener"><b>Visit</b><span>Shop 6G, Nigam Complex</span><span class="small mut">Rishi Nagar, Dhobi Ghaat Road, Hisar, Haryana ${esc(K.address.pin)}</span></a></div>
     <p class="small mut" style="margin-top:12px">GSTIN ${esc(K.gstin)} · Udyam ${esc(K.udyam)}</p>`;
 
-  V.credits = () => `<section class="band"><div class="wrap"><h1>Photo credits</h1><p>Photos of real places, used under Creative Commons licences. We adjusted colour and cropped them; the adjusted versions are shared under the same licence.</p>
-    <ul class="credits">${Object.values(PHOTOS).map(p => `<li><img src="${p.src}-800.webp" width="160" height="${Math.round(160 * p.h / p.w)}" alt="" loading="lazy"><span><b>${esc(p.alt)}</b><br>by ${esc(p.by)}, <a href="${p.licUrl}" rel="noopener license">${esc(p.lic)}</a> · <a href="${p.page}" rel="noopener">original on Wikimedia Commons</a></span></li>`).join('')}</ul></div></section>`;
+  V.credits = () => `<section class="band"><div class="wrap"><h1>Photo credits</h1><p>Real-world photos. The two below are used under Creative Commons licences; we adjusted colour and cropped them, and the adjusted versions are shared under the same licence.</p>
+    <ul class="credits">${Object.values(PHOTOS).map(p => `<li><img src="${p.src}-800.webp" width="160" height="${Math.round(160 * p.h / p.w)}" alt="" loading="lazy"><span><b>${esc(p.alt)}</b><br>by ${esc(p.by)}, <a href="${p.licUrl}" rel="noopener license">${esc(p.lic)}</a> · <a href="${p.page}" rel="noopener">original on Wikimedia Commons</a></span></li>`).join('')}</ul>
+    <h2>Photos from Unsplash</h2><ul class="credits">${Object.values(UNSPLASH).map(p => `<li><img src="${p.raw}&w=320&q=60&fm=webp&fit=crop&ar=3:2" width="160" height="107" alt="" loading="lazy"><span><b>${esc(p.alt)}</b><br>Photo by <a href="${p.byUrl}?${UTM}" rel="noopener">${esc(p.by)}</a> on <a href="https://unsplash.com/?${UTM}" rel="noopener">Unsplash</a></span></li>`).join('')}</ul></div></section>`;
   V.contact = () => `<section class="band"><div class="wrap"><span class="eyebrow">Contact</span><h1>Let’s plan your next project</h1>
     <p>Tell us what you are building. We reply with stock, prices and delivery time.</p>${CONTACT()}
     <div class="mapwrap reveal" id="mapbox">${MAPCARD()}</div>

@@ -286,3 +286,28 @@ input[type=range].sunrange::-moz-range-thumb{width:30px;height:30px;border-radiu
 @media (prefers-reduced-motion:reduce){.photohero>img{animation:none}.story img,.story .more{transition:none}}
 .credits{list-style:none;padding:0;display:grid;gap:16px}.credits li{display:flex;gap:16px;align-items:center}.credits img{border-radius:10px;flex:none}
 @media (max-width:800px){.stories{grid-template-columns:1fr}}
+
+/* Category photo tiles */
+.cattiles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:22px}
+.cattile{position:relative;display:block;aspect-ratio:3/2;border-radius:20px;overflow:hidden;isolation:isolate;color:#fff;text-decoration:none;box-shadow:0 10px 26px rgba(2,61,31,.14);transition:transform .35s,box-shadow .35s}
+.cattile img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1s cubic-bezier(.2,.7,.2,1)}
+.cattile .shade{position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(2,30,15,0) 35%,rgba(2,30,15,.85))}
+.cattile .txt{position:absolute;left:0;right:0;bottom:0;padding:16px 18px;display:grid;gap:3px}
+.cattile b{font:700 20px/1.2 var(--head-font,Poppins),sans-serif}
+.cattile .txt span{font-size:13.5px;color:#dfeee3}
+.cattile em{font-style:normal;font-weight:700;color:var(--gold);font-size:14px;margin-top:4px}
+.cattile:hover{transform:translateY(-6px);box-shadow:0 22px 40px rgba(2,61,31,.25)}
+.cattile:hover img{transform:scale(1.08)}
+/* Photo backgrounds on path cards and the quote band */
+.pathcard>img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;opacity:.33;transition:opacity .4s,transform 1s}
+.pathcard:hover>img.bg{opacity:.5;transform:scale(1.06)}
+.photoband{position:relative;isolation:isolate;overflow:hidden;color:#fff}
+.photoband>img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.photoband::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(2,40,20,.92),rgba(2,40,20,.55) 60%,rgba(242,194,48,.35))}
+.photoband h2,.photoband p,.photoband a{color:#fff}
+.photoband .btn{background:var(--gold);color:#1b1503;border-color:var(--gold)}
+.photoband .credit{top:auto;bottom:10px}
+@media (max-width:900px){.cattiles{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:560px){.cattiles{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.cattile,.cattile img,.pathcard>img.bg{transition:none}}
+.cattile{background:var(--co-deep)}.photoband{background:var(--co-deep)}.noimg>.credit{display:none}
