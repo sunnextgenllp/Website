@@ -2,7 +2,7 @@
 /**
  * Plugin Name: SunNext Site Kit
  * Description: SunNext Gen brand colours for the Solak theme, trust and certificate sections, footer business details, and the SunNext product catalogue for WooCommerce.
- * Version:     1.1.0
+ * Version:     1.1.1
  * Author:      SunNext Gen LLP
  * Requires PHP: 7.4
  * Text Domain: sunnext-site-kit
@@ -12,7 +12,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-const SNG_KIT_VERSION = '1.1.0';
+const SNG_KIT_VERSION = '1.1.1';
 const SNG_BATCH       = 12; // products per import step, keeps each request short
 
 /** Business details shown on the site. */
@@ -400,7 +400,9 @@ add_action( 'wp_enqueue_scripts', function () {
 		wp_dequeue_style( 'dashicons' );
 	}
 	wp_dequeue_script( 'wp-embed' );
-}, 100 );
+	// The agency's "Custom Plugin" ships a stylesheet that only paints the site blue; our green replaces it.
+	wp_dequeue_style( 'custom-theme-blue-color-css' );
+}, 120 );
 
 /* ------------------------------------------------------------------ */
 /* Product import (runs in small steps in the background)              */
