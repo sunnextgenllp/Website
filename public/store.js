@@ -112,6 +112,12 @@
     <p>Every rooftop needs the same five things. Tap a level to see the parts.</p>
     <ol class="stops">${STOPS.map(([cat, t, d], i) => `<li><a class="stop" href="#shop" data-cat="${esc(cat)}"><span class="lv">${i + 1}</span>${pic(cat)}<b>${esc(t)}</b><p>${esc(d)}</p><span class="go">${S.products.filter(p => p.category === cat).length} parts →</span></a></li>`).join('')}</ol></div></section>
 
+  <section class="band realindia reveal"><div class="wrap"><span class="eyebrow">Real India runs on sunlight</span><h2>From one rooftop to a whole solar park</h2>
+    <p class="mut" style="max-width:62ch">The same parts hold it all together: structures, channels, clamps, cables, boxes and earthing. Tap a story to find what it needs.</p>
+    <div class="stories">
+      <a class="story" href="#surya-ghar">${sitePhoto('rooftops')}<span class="shade"></span><span class="txt"><span class="tag">Homes · 1 to 10 kW</span><b>Rooftops like these, street after street</b><span class="more">Small structures, DCDB, earthing and MC4 for PM Surya Ghar homes <i>→</i></span></span>${credit('rooftops')}</a>
+      <a class="story" href="#contact">${sitePhoto('bhadla')}<span class="shade"></span><span class="txt"><span class="tag">EPC and utility · MW scale</span><b>Parks that stretch to the horizon</b><span class="more">Bulk GI channels, purlins, cable trays and fasteners with one invoice <i>→</i></span></span>${credit('bhadla')}</a>
+    </div></div></section>
   <section class="band panelband reveal"><div class="wrap slider"><div class="row" style="justify-content:space-between;align-items:end"><div><span class="eyebrow">Ready to ship</span><h2>Order online today</h2></div>
     <div class="nav2"><button data-slide="-1" aria-label="Previous products">←</button><button data-slide="1" aria-label="Next products">→</button></div></div>
     <div class="track" id="ptrack" tabindex="0" aria-label="Products with online prices">${ready.map(card).join('')}</div></div></section>
@@ -142,8 +148,8 @@
     ['Is the company certified?', 'SunNext Gen LLP is ISO 9001:2015 and ISO 14001:2015 certified, a member of BNI (Pragati chapter, Urban Haryana), an MSME (Udyam) registered micro enterprise (UDYAM-HR-06-0090345), and a DPIIT-recognised startup under Startup India (certificate DIPP275521).']
   ];
 
-  V.about = () => `<section class="band hero" style="grid-template-columns:1fr"><div class="wrap"><span class="eyebrow">About SunNext Gen LLP</span><h1>One Roof. Multiple Solutions. <em>One Reliable Partner.</em></h1>
-    <p style="max-width:70ch">A Hisar company that manufactures, trades and supplies solar structures and balance-of-system parts in bulk, for EPC companies, installers, contractors, dealers, distributors and project buyers.</p></div></section>
+  V.about = () => `<section class="band hero photohero" style="grid-template-columns:1fr">${sitePhoto('rooftops', '100vw', true)}<div class="wrap"><span class="eyebrow">About SunNext Gen LLP</span><h1>One Roof. Multiple Solutions. <em>One Reliable Partner.</em></h1>
+    <p style="max-width:70ch">A Hisar company that manufactures, trades and supplies solar structures and balance-of-system parts in bulk, for EPC companies, installers, contractors, dealers, distributors and project buyers.</p></div>${credit('rooftops')}</section>
   <section class="band"><div class="wrap founder"><img src="img/neeraj-gupta-960.webp" srcset="img/neeraj-gupta-480.webp 480w, img/neeraj-gupta-960.webp 960w" sizes="(max-width:760px) 280px, 320px" width="960" height="960" alt="Neeraj Gupta, Partner, SunNext Gen LLP" fetchpriority="high">
     <div><span class="eyebrow">Our story</span><h2>Why we built one roof for solar</h2>
     <p>The idea took shape when Neeraj Gupta returned to his hometown, Hisar. Installers, dealers and EPC companies were calling several suppliers for the materials of a single project. Inspired by stores where many brands and categories sit under one roof, he set out to do the same for solar procurement.</p>
@@ -163,6 +169,17 @@
       <a class="cert" href="img/msme-udyam-1600.webp" target="_blank" rel="noopener"><img src="img/msme-udyam-800.webp" width="800" height="382" alt="Udyam registration certificate from the Ministry of MSME, Government of India, for SunNext Gen LLP, micro enterprise, manufacturing, number UDYAM-HR-06-0090345" loading="lazy"><b>MSME (Udyam)</b><span class="small mut">Micro enterprise, Manufacturing · No. UDYAM-HR-06-0090345</span></a>
       <div class="cert" style="align-content:center"><b>BNI member</b><span class="small mut">Pragati chapter, Urban Haryana region · Business Network International, the referral network for business owners</span></div>
     </div></div></section>`;
+
+  // Real-world photos (Wikimedia Commons, licensed CC BY-SA; colour-adjusted and cropped). Credits: #credits.
+  const PHOTOS = {
+    rooftops: { src: 'img/photos/rooftops-mehsana', w: 1600, h: 772, alt: 'Rooftop solar panels on homes in Mehsana, Gujarat, India',
+      by: 'Nizil Shah', lic: 'CC BY-SA 4.0', licUrl: 'https://creativecommons.org/licenses/by-sa/4.0/', page: 'https://commons.wikimedia.org/wiki/File:Rooftop_Solar_panels_on_homes_in_Mehsana,_Gujarat,_India.jpg' },
+    bhadla: { src: 'img/photos/bhadla-solar-park', w: 1600, h: 900, alt: 'Aerial view of the AMP Energy plant at Bhadla Solar Park, Rajasthan, India',
+      by: 'Sarvajanik Puralekh', lic: 'CC BY-SA 2.0', licUrl: 'https://creativecommons.org/licenses/by-sa/2.0/', page: 'https://commons.wikimedia.org/wiki/File:AMP_Energy_Bhadla_Solar_Power_Plant_-_53699816551.jpg' }
+  };
+  const sitePhoto = (k, sizes = '(max-width:800px) 100vw, 50vw', eager) => { const p = PHOTOS[k];
+    return `<img src="${p.src}-800.webp" srcset="${p.src}-800.webp 800w, ${p.src}-1600.webp 1600w" sizes="${sizes}" width="${p.w}" height="${p.h}" alt="${esc(p.alt)}" ${eager ? 'fetchpriority="high"' : 'loading="lazy"'} decoding="async">`; };
+  const credit = k => `<span class="credit">Photo: ${esc(PHOTOS[k].by)} · ${esc(PHOTOS[k].lic)}</span>`;
 
   // Drawn map card first; the live Google map loads only when asked (faster page, works where embeds are blocked).
   const MAPCARD = () => `<button class="mapcard" data-map aria-label="Show SunNext Gen LLP on the live Google map">
@@ -184,6 +201,8 @@
     <a href="${esc(K.maps.url)}" rel="noopener"><b>Visit</b><span>Shop 6G, Nigam Complex</span><span class="small mut">Rishi Nagar, Dhobi Ghaat Road, Hisar, Haryana ${esc(K.address.pin)}</span></a></div>
     <p class="small mut" style="margin-top:12px">GSTIN ${esc(K.gstin)} · Udyam ${esc(K.udyam)}</p>`;
 
+  V.credits = () => `<section class="band"><div class="wrap"><h1>Photo credits</h1><p>Photos of real places, used under Creative Commons licences. We adjusted colour and cropped them; the adjusted versions are shared under the same licence.</p>
+    <ul class="credits">${Object.values(PHOTOS).map(p => `<li><img src="${p.src}-800.webp" width="160" height="${Math.round(160 * p.h / p.w)}" alt="" loading="lazy"><span><b>${esc(p.alt)}</b><br>by ${esc(p.by)}, <a href="${p.licUrl}" rel="noopener license">${esc(p.lic)}</a> · <a href="${p.page}" rel="noopener">original on Wikimedia Commons</a></span></li>`).join('')}</ul></div></section>`;
   V.contact = () => `<section class="band"><div class="wrap"><span class="eyebrow">Contact</span><h1>Let’s plan your next project</h1>
     <p>Tell us what you are building. We reply with stock, prices and delivery time.</p>${CONTACT()}
     <div class="mapwrap reveal" id="mapbox">${MAPCARD()}</div>
@@ -362,7 +381,7 @@
     const key = h.startsWith('product-') ? 'product' : V[h] ? h : 'home';
     view.innerHTML = key === 'product' ? V.product(h.slice(8)) : V[key]();
     document.querySelectorAll('#nav a').forEach(a => a.getAttribute('href') === '#' + key ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
-    document.title = ({ home: 'Solar structures and rooftop parts', shop: 'All parts', kit: 'Rooftop kit builder', savings: 'Solar savings estimate', partner: 'Installer partner program', 'surya-ghar': 'PM Surya Ghar parts', cart: 'Cart', track: 'Track an order', done: 'Order placed', about: 'About us and our founder', contact: 'Contact', product: S.products.find(p => 'product-' + p.slug === h)?.name || 'Product' })[key] + ' | SunNext Gen';
+    document.title = ({ home: 'Solar structures and rooftop parts', shop: 'All parts', kit: 'Rooftop kit builder', savings: 'Solar savings estimate', partner: 'Installer partner program', 'surya-ghar': 'PM Surya Ghar parts', cart: 'Cart', track: 'Track an order', done: 'Order placed', about: 'About us and our founder', credits: 'Photo credits', contact: 'Contact', product: S.products.find(p => 'product-' + p.slug === h)?.name || 'Product' })[key] + ' | SunNext Gen';
     reveal();
     if (key === 'kit') drawKit();
     if (key === 'savings') drawSavings();
