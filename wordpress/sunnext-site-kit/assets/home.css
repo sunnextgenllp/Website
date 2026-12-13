@@ -171,6 +171,18 @@
 .sng-home .sng-certs{background:#fff}
 
 /* Responsive */
+.sh-main-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.sh-main-card{display:grid;grid-template-columns:120px 1fr;gap:18px;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:18px;transition:transform .25s,box-shadow .25s,border-color .25s}
+.sh-main-card:hover{transform:translateY(-4px);box-shadow:0 18px 40px #023d1f14;border-color:var(--gold)}
+.sh-main-img{display:block;aspect-ratio:1;border-radius:14px;background:#f4f6f3;overflow:hidden}
+.sh-main-img img{width:100%;height:100%;object-fit:contain;display:block}
+.sh-main-card h3{font:700 18px/1.25 "Poppins",sans-serif;margin:2px 0 10px}.sh-main-card h3 a{color:var(--f);text-decoration:none}
+.sh-main-card ul{list-style:none;margin:0 0 12px;padding:0;display:grid;gap:6px}
+.sh-main-card li{display:flex;gap:8px;align-items:flex-start;font-size:14px;line-height:1.45;color:var(--mut)}
+.sh-main-card li .sh-ico{width:16px;height:16px;flex:none;margin-top:2px;color:var(--g)}
+.sh-main-wa{display:inline-flex;gap:6px;align-items:center;font-weight:700;font-size:14px;color:var(--g);text-decoration:none}.sh-main-wa .sh-ico{width:16px;height:16px}
+@media (max-width:1100px){.sh-main-grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:600px){.sh-main-grid{grid-template-columns:1fr}.sh-main-card{grid-template-columns:88px 1fr;gap:14px;padding:14px}}
 @media (max-width:1100px){.sh-stories{grid-template-columns:repeat(2,1fr)}.sh-why,.sh-steps{grid-template-columns:repeat(2,1fr)}.sh-mini-grid{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:900px){.sh-hero-grid,.sh-about-grid,.sh-split,.sh-faq-wrap,.sh-cta-grid{grid-template-columns:1fr;gap:40px}.sh-hero-board{max-width:520px}.sh-facts{grid-template-columns:repeat(2,1fr)}}
 @media (max-width:600px){.sh-range{grid-template-columns:1fr}.sh-fam{grid-template-columns:96px 1fr;gap:14px;padding:16px}.sh-stories{grid-template-columns:1fr}.sh-story{aspect-ratio:4/3}.sh-why,.sh-steps,.sh-about-cards{grid-template-columns:1fr}.sh-mini-grid{grid-template-columns:repeat(2,1fr)}.sh-btn{padding:14px 20px;font-size:15px}.sh-hero-board{gap:10px}.sh-tile-1,.sh-tile-3{transform:translateY(14px)}.sh-arrows{display:none}.sh-founder{grid-template-columns:96px 1fr;gap:16px;padding:16px}.sh-founder img{width:96px;height:120px}}
