@@ -189,7 +189,7 @@ function sng_home_render() {
 			</div>
 			<ul class="sh-facts">
 				<li><b><?php echo (int) $count; ?>+</b><span>products in our range</span></li>
-				<li><b>ISO</b><span>9001 &amp; 14001 certified</span></li>
+				<li><b>ISO</b><span>9001, 14001 &amp; 45001 certified</span></li>
 				<li><b>MSME</b><span>Udyam registered</span></li>
 				<li><b>GST</b><span>invoice on every order</span></li>
 			</ul>
@@ -210,7 +210,7 @@ function sng_home_render() {
 	<div class="sh-marquee-track">
 		<?php for ( $r = 0; $r < 2; $r++ ) : ?>
 			<ul<?php echo $r ? ' aria-hidden="true"' : ''; ?>>
-				<li><?php echo sng_icon( 'check' ); ?>ISO 9001:2015 &amp; ISO 14001:2015</li>
+				<li><?php echo sng_icon( 'check' ); ?>ISO 9001, 14001 &amp; 45001 certified</li>
 				<li><?php echo sng_icon( 'check' ); ?>MSME (Udyam) registered</li>
 				<li><?php echo sng_icon( 'check' ); ?>Startup India (DPIIT) recognised</li>
 				<li><?php echo sng_icon( 'check' ); ?>BNI member, Pragati chapter</li>
@@ -236,7 +236,7 @@ function sng_home_render() {
 			<span class="sh-eyebrow">About SunNext Gen</span>
 			<h2>A Hisar company building the parts that hold solar together</h2>
 			<p>SunNext Gen LLP manufactures, trades and supplies solar structures and balance-of-system parts in bulk for EPC companies, installers, contractors, dealers, distributors and project buyers. Alongside supply, our team installs residential, commercial and industrial solar plants and runs panel-cleaning visits.</p>
-			<p>We are ISO 9001:2015 and ISO 14001:2015 certified, MSME (Udyam) registered, recognised by Startup India (DPIIT) and members of BNI, Pragati chapter.</p>
+			<p>We are certified to ISO 9001:2015 (quality), ISO 14001:2015 (environment) and ISO 45001:2018 (occupational health and safety), MSME (Udyam) registered, recognised by Startup India (DPIIT) and members of BNI, Pragati chapter.</p>
 			<figure class="sh-founder">
 				<img src="<?php echo esc_url( plugins_url( 'images/founder-320.webp', SNG_KIT_FILE ) ); ?>" width="160" height="200" loading="lazy" decoding="async" alt="Neeraj Gupta, Director of SunNext Gen LLP">
 				<figcaption>
@@ -320,7 +320,7 @@ function sng_home_render() {
 			<div><?php echo sng_icon( 'layers' ); ?><b>Hot-dip galvanised steel</b><p>HDG and pre-galvanised structure members and fasteners that resist corrosion on rooftops and open fields.</p></div>
 			<div><?php echo sng_icon( 'bolt' ); ?><b>Copper-bonded earthing</b><p>Copper-bonded, GI and pure copper electrodes, plates and strips with backfill compound for low earth resistance.</p></div>
 			<div><?php echo sng_icon( 'shield' ); ?><b>Protected switchgear</b><p>ACDB and DCDB built with MCBs, SPDs and fuses in weatherproof enclosures for safe isolation.</p></div>
-			<div><?php echo sng_icon( 'check' ); ?><b>Certified processes</b><p>Quality and environmental systems certified to ISO 9001:2015 and ISO 14001:2015.</p></div>
+			<div><?php echo sng_icon( 'check' ); ?><b>Certified processes</b><p>Quality, environment and health-and-safety systems certified to ISO 9001, ISO 14001 and ISO 45001.</p></div>
 		</div>
 	</div>
 </section>
