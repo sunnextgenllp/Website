@@ -2,7 +2,7 @@
 /**
  * Plugin Name: SunNext Site Kit
  * Description: SunNext Gen brand colours for the Solak theme, trust and certificate sections, footer business details, and the SunNext product catalogue for WooCommerce.
- * Version:     1.1.1
+ * Version:     1.1.2
  * Author:      SunNext Gen LLP
  * Requires PHP: 7.4
  * Text Domain: sunnext-site-kit
@@ -12,7 +12,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-const SNG_KIT_VERSION = '1.1.1';
+const SNG_KIT_VERSION = '1.1.2';
 const SNG_BATCH       = 12; // products per import step, keeps each request short
 
 /** Business details shown on the site. */
@@ -137,10 +137,12 @@ function sng_filter_page( $html ) {
 		return $html;
 	}
 	$html = sng_recolor( $html );
+	// Fill the theme's page banner when it is empty; hide it only if it stays empty.
+	$empty = '#<div class="breadcumb-content">\s*</div>#';
 	if ( ! empty( $GLOBALS['sng_banner'] ) ) {
-		$html = preg_replace( '#<div class="breadcumb-content">\s*</div>#', $GLOBALS['sng_banner'], $html, 1 );
+		$html = preg_replace( $empty, $GLOBALS['sng_banner'], $html, 1 );
 	}
-	if ( strpos( $html, 'breadcumb-content sng-banner' ) === false ) {
+	if ( preg_match( $empty, $html ) ) {
 		$html = preg_replace( '/<body\b([^>]*?)class="/', '<body$1class="sng-no-banner ', $html, 1 );
 	}
 	// One H1 per page: the home slider repeats its heading as H1 on every slide.

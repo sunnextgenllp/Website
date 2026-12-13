@@ -1,0 +1,10 @@
+Hostinger deploy key for sunnextgen.com (read-only)
+
+1. Open https://github.com/sunnextgenllp/Website/settings/keys
+2. Click "Add deploy key"
+3. Title: Hostinger sunnextgen.com
+4. Key: paste the line below. Leave "Allow write access" UNTICKED.
+
+ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAABgQCmovS1dZAJ24qXDdwK4uPq+OanP1dJODNd/d1v8qoS9Cp0dOdYWFar1I1H4HMVCRs8+4TyeOlE1DeKEejEBeuRFYHj224RUybCoAC6U7n5amh3n4bhnSyHu/D0cd918Do3LGWD3FEj/Uil9xgMC0uDRnddLX345zhDgvJ/kTr1cG2tLucMGYhT3th0nQ9oWtAvpaNxvJg88VFwUi5+X4nDQb9lbMlbEr+3x/WZuq2rnrRZwRqFbZ+mPydmFGzoZpM+8YDBH8zsnSbh0zLUINN21V44alu5QQMD1szI8NV+xIKke3THoaEMlpoU74jLXkD5n7TheNFt32gZI3++AinPkrmQHG4B8SAq5k6pde3CUF2i8Q3owTbUELhxoTK8QBxVpBP/w/SpaP9GTV0MSx7hrevU2f0WXKThJlnQm69MBMY1yCiAiiHlZt+QbtMqyPgAnI4lhFjjL1sfix0bWlbYMGD7BdsZuah+R1KCeu7vQpU9fekiE9aXSX//mW+HhjM= u302876436@in-mum-web674.main-hosting.eu
+
+This is a public key: it is safe to share and store.
