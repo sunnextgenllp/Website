@@ -171,7 +171,7 @@ function sng_img( $file ) {
 
 function sng_trust_bar() {
 	$items = array(
-		'ISO 9001:2015 and ISO 14001:2015 certified',
+		'ISO 9001, ISO 14001 and ISO 45001 certified',
 		'MSME (Udyam) registered',
 		'Startup India (DPIIT) recognised',
 		'BNI member, Pragati chapter',
@@ -188,18 +188,24 @@ function sng_trust_bar() {
 function sng_certificates() {
 	$b     = sng_biz();
 	$certs = array(
-		array( 'iso-9001-400.webp', 'ISO 9001:2015', 'Quality management system' ),
-		array( 'iso-14001-400.webp', 'ISO 14001:2015', 'Environmental management system' ),
-		array( 'msme-udyam-800.webp', 'MSME (Udyam)', $b['udyam'] ),
-		array( 'startup-india-800.webp', 'Startup India', 'DPIIT recognised, ' . $b['dipp'] ),
+		array( 'iso-9001', 'ISO 9001:2015', 'Quality management system', '305026070620Q' ),
+		array( 'iso-14001', 'ISO 14001:2015', 'Environmental management system', '305026070621E' ),
+		array( 'iso-45001', 'ISO 45001:2018', 'Occupational health and safety', '305026070622HS' ),
+		array( 'msme-udyam', 'MSME (Udyam)', $b['udyam'], '' ),
+		array( 'startup-india', 'Startup India', 'DPIIT recognised, ' . $b['dipp'], '' ),
 	);
 	$out = '<section class="sng-certs"><div class="sng-wrap"><span class="sng-eyebrow">Certified and recognised</span>'
 		. '<h2>Buy from a registered, audited manufacturer</h2>'
-		. '<p class="sng-lead">Every order comes with a GST invoice from ' . esc_html( $b['name'] ) . ', GSTIN ' . esc_html( $b['gstin'] ) . '. We are members of BNI, Pragati chapter, Urban Haryana.</p><div class="sng-cert-grid">';
+		. '<p class="sng-lead">Our quality, environment and health-and-safety systems are certified by QRO Certification (IAF member) for manufacturing, supply, installation and maintenance of solar structures and accessories, and solar EPC projects. Every order comes with a GST invoice from ' . esc_html( $b['name'] ) . ', GSTIN ' . esc_html( $b['gstin'] ) . '.</p><div class="sng-cert-grid">';
 	foreach ( $certs as $c ) {
-		$out .= '<figure class="sng-cert"><a href="' . sng_img( $c[0] ) . '" target="_blank" rel="noopener"><img src="' . sng_img( $c[0] ) . '" alt="' . esc_attr( $c[1] . ' certificate of SunNext Gen LLP' ) . '" loading="lazy" width="400" height="300"></a>'
-			. '<figcaption><b>' . esc_html( $c[1] ) . '</b><span>' . esc_html( $c[2] ) . '</span></figcaption></figure>';
+		$iso   = '' !== $c[3];
+		$thumb = sng_img( $c[0] . ( $iso ? '-400.webp' : '-800.webp' ) );
+		$full  = sng_img( $c[0] . ( $iso ? '-1200.webp' : '-1600.webp' ) );
+		$meta  = $iso ? '<small>Cert. no. ' . esc_html( $c[3] ) . ' &middot; valid to 5 July 2029</small>' : '';
+		$out  .= '<figure class="sng-cert"><a href="' . $full . '" target="_blank" rel="noopener"><img src="' . $thumb . '" alt="' . esc_attr( $c[1] . ' certificate of SunNext Gen LLP' ) . '" loading="lazy" width="400" height="300"></a>'
+			. '<figcaption><b>' . esc_html( $c[1] ) . '</b><span>' . esc_html( $c[2] ) . '</span>' . $meta . '</figcaption></figure>';
 	}
+	$out .= '</div><p class="sng-cert-note">ISO certificates can be checked at <a href="https://www.qrocert.org" target="_blank" rel="noopener nofollow">qrocert.org</a> using the certificate number.</p>';
 	return $out . '</div></div></section>';
 }
 
@@ -229,7 +235,7 @@ function sng_footer_details() {
 	return '<div class="sng-foot"><div class="sng-wrap">'
 		. '<p><b>' . esc_html( $b['name'] ) . '</b> &middot; ' . esc_html( $b['address'] ) . ' &middot; <a href="' . esc_url( $b['maps'] ) . '" target="_blank" rel="noopener">Directions</a></p>'
 		. '<p><a href="tel:' . esc_attr( $b['tel'] ) . '">' . esc_html( $b['phone'] ) . '</a> &middot; <a href="mailto:' . esc_attr( $b['email'] ) . '">' . esc_html( $b['email'] ) . '</a> &middot; <a href="https://wa.me/' . esc_attr( $b['whatsapp'] ) . '" target="_blank" rel="noopener">WhatsApp</a></p>'
-		. '<p>GSTIN ' . esc_html( $b['gstin'] ) . ' &middot; ' . esc_html( $b['udyam'] ) . ' &middot; ISO 9001:2015 &middot; ISO 14001:2015 &middot; Startup India (DPIIT) &middot; BNI Pragati, Urban Haryana</p>'
+		. '<p>GSTIN ' . esc_html( $b['gstin'] ) . ' &middot; ' . esc_html( $b['udyam'] ) . ' &middot; ISO 9001:2015 &middot; ISO 14001:2015 &middot; ISO 45001:2018 &middot; Startup India (DPIIT) &middot; BNI Pragati, Urban Haryana</p>'
 		. '</div></div>';
 }
 
